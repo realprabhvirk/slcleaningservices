@@ -153,10 +153,9 @@ mark {
 }
 .header-inner { display: flex; align-items: center; gap: 0.75rem; min-height: var(--header-h); }
 .brand { display: inline-flex; align-items: center; gap: 0.75rem; margin-right: auto; text-decoration: none; color: var(--black); }
-/* Logo is a square tile by client request. Never round it into a circle. */
-.logo-tile { width: 56px; height: 56px; border-radius: 0; flex: none; }
-.brand-name { font-weight: 800; font-size: 1.2rem; line-height: 1; letter-spacing: -0.02em; }
-.brand-name small { display: block; margin-top: 0.2rem; font-weight: 500; font-size: 0.85rem; letter-spacing: 0; color: var(--text-muted); }
+/* Horizontal logo: emblem plus "SL Cleaning Services" wordmark */
+.logo { display: block; width: auto; height: 40px; flex: none; }
+@media (min-width: 420px) { .logo { height: 46px; } }
 
 .header-call { min-height: 46px; padding: 0.5rem 0.9rem; font-size: 1rem; box-shadow: 3px 3px 0 var(--black); }
 .header-call .call-long { display: none; }
@@ -209,16 +208,13 @@ mark {
 }
 @media (min-width: 900px) {
   :root { --header-h: 88px; }
-  .logo-tile { width: 64px; height: 64px; }
+  .logo { height: 58px; }
   .nav-toggle { display: none; }
   .site-nav ul { display: flex; gap: 0.15rem; }
   .site-nav a { padding: 0.45rem 0.8rem; }
   .site-nav a:hover { background: var(--grey); }
   .site-nav a[aria-current="page"] { background: var(--yellow); }
   .header-call { margin-left: 0.75rem; }
-}
-@media (max-width: 599px) {
-  .brand-name { display: none; }
 }
 
 /* Photos: black frame on a flat offset block */
@@ -514,8 +510,8 @@ mark {
 @media (min-width: 1024px) {
   .footer-grid { grid-template-columns: 1.2fr 0.7fr 1.4fr 1.3fr; gap: 3rem; }
 }
-/* Logo is a square tile by client request. Yellow edge keeps it reading as square on black. */
-.footer-logo { width: 96px; height: 96px; border-radius: 0; margin-bottom: 1rem; outline: 3px solid var(--yellow); }
+/* The logo is drawn for a white background, so it sits on a white plate in the black footer */
+.footer-logo { display: block; width: 100%; max-width: 260px; height: auto; margin-bottom: 1rem; padding: 10px 14px; background: var(--white); border: 3px solid var(--yellow); }
 .site-footer h2 { font-size: 0.95rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--yellow); margin-bottom: 0.8rem; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
 .site-footer li { margin-bottom: 0.45rem; }
@@ -525,14 +521,151 @@ mark {
 .footer-base { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid #2E2E2B; font-size: 0.9rem; }
 .footer-base p { margin: 0; }
 
-/* Before and after slider: built by main.js only when real before/after photos are added.
-   Markup: <div class="ba" data-ba><img class="ba-before"><img class="ba-after"></div> */
-.ba { position: relative; overflow: hidden; border: var(--border); background: var(--grey); aspect-ratio: 4 / 3; }
-.ba img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.ba .ba-after { clip-path: inset(0 0 0 var(--ba, 50%)); }
-.ba-handle { position: absolute; top: 0; bottom: 0; left: var(--ba, 50%); width: 6px; margin-left: -3px; background: var(--yellow); border-left: 1px solid var(--black); border-right: 1px solid var(--black); }
-.ba-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
-.ba-range:focus-visible + .ba-handle { outline: 3px solid var(--black); }
+/* Before and after slider. Two stacked photos, the "after" layer is clipped at the handle.
+   Works as a static 50/50 split without JS; main.js adds the draggable, keyboard-operable control. */
+.ba {
+  position: relative;
+  overflow: hidden;
+  border: var(--border);
+  background: var(--grey);
+  aspect-ratio: var(--ratio, 4 / 3);
+  user-select: none;
+}
+.ba-layer { position: absolute; inset: 0; }
+.ba-layer picture,
+.ba-layer img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ba-after { clip-path: inset(0 0 0 var(--ba, 50%)); }
+.ba-label {
+  position: absolute;
+  top: 12px;
+  z-index: 1;
+  margin: 0;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border: var(--border);
+}
+.ba-before .ba-label { left: 12px; background: var(--white); }
+.ba-after .ba-label { right: 12px; background: var(--yellow); }
+.ba-handle {
+  position: absolute;
+  top: 0; bottom: 0;
+  left: var(--ba, 50%);
+  z-index: 2;
+  width: 6px;
+  margin-left: -3px;
+  background: var(--yellow);
+  border-left: 2px solid var(--black);
+  border-right: 2px solid var(--black);
+  pointer-events: none;
+}
+.ba-knob {
+  position: absolute;
+  top: 50%; left: 50%;
+  display: grid;
+  place-items: center;
+  width: 54px; height: 54px;
+  transform: translate(-50%, -50%);
+  background: var(--yellow);
+  border: var(--border);
+  border-radius: 50%;
+  box-shadow: 3px 3px 0 var(--black);
+}
+.ba-knob svg { width: 26px; height: 26px; fill: var(--black); }
+.ba-range {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+}
+.ba-range:focus-visible + .ba-handle .ba-knob { outline: 3px solid var(--black); outline-offset: 4px; }
+.ba-caption { margin: 0.9rem 0 0; font-weight: 600; font-size: 0.98rem; }
+.ba--tall { --ratio: 3 / 4; }
+.ba-wrap { position: relative; margin: 0 15px 0 0; }
+/* Flat offset block behind the slider: yellow with a black edge */
+.ba-wrap .ba,
+.ba-box .ba { box-shadow: 12px 12px 0 var(--yellow), 12px 12px 0 3px var(--black); }
+.ba-wrap .ba-caption,
+.ba-box .ba-caption { margin-top: 1.6rem; }
+.ba-box { margin: 0 15px 0 0; }
+
+/* Tall photos (portrait job shots) */
+.photo--tall { aspect-ratio: 4 / 5; }
+.photo-frame--tall { max-width: 440px; }
+.svc-side .photo-frame--tall,
+.svc-side .ba-box { max-width: 380px; }
+
+/* Scrolling strip of real job photos */
+.reel { padding: clamp(3.5rem, 8vw, 6rem) 0 0; }
+.reel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem 2rem; margin-bottom: 2rem; }
+.reel-head h2 { margin: 0; }
+.reel-head p { margin: 0.5rem 0 0; max-width: 34rem; }
+.reel-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 46px;
+  padding: 0.5rem 1rem;
+  font: 700 1rem/1 var(--font);
+  background: var(--white);
+  color: var(--black);
+  border: var(--border);
+  box-shadow: 3px 3px 0 var(--black);
+  cursor: pointer;
+}
+.reel-toggle svg { width: 18px; height: 18px; fill: currentColor; }
+.reel-toggle .icon-play { display: none; }
+.reel-toggle[aria-pressed="true"] .icon-play { display: block; }
+.reel-toggle[aria-pressed="true"] .icon-pause { display: none; }
+.reel-toggle[hidden] { display: none; }
+
+.marquee {
+  overflow-x: auto;
+  background: var(--yellow);
+  border-top: var(--border);
+  border-bottom: var(--border);
+  padding: 1.5rem 0;
+}
+.marquee-track { display: flex; width: max-content; }
+.marquee-group { display: flex; flex: none; gap: 1.25rem; margin: 0; padding: 0 1.25rem 0 0; list-style: none; }
+.marquee-group:first-child { padding-left: 1.25rem; }
+.marquee-group li { position: relative; flex: none; }
+.marquee-group picture { display: block; }
+.marquee-group img {
+  display: block;
+  width: auto;
+  height: clamp(210px, 30vw, 320px);
+  border: var(--border);
+  background: var(--grey);
+  box-shadow: 5px 5px 0 var(--black);
+}
+.marquee-tag {
+  position: absolute;
+  left: 10px; bottom: 10px;
+  margin: 0;
+  padding: 0.25rem 0.55rem;
+  background: var(--black);
+  color: var(--yellow);
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.marquee-group[aria-hidden="true"] { display: none; }
+.js .marquee.is-running { overflow: hidden; }
+.js .marquee.is-running .marquee-group[aria-hidden="true"] { display: flex; }
+.js .marquee.is-running .marquee-group:first-child { padding-left: 0; }
+.js .marquee.is-running .marquee-track { animation: reel var(--dur, 60s) linear infinite; }
+.js .marquee.is-running.is-paused .marquee-track,
+.js .marquee.is-running:hover .marquee-track,
+.js .marquee.is-running:focus-within .marquee-track { animation-play-state: paused; }
+@keyframes reel { to { transform: translateX(-50%); } }
 
 /* Scroll reveal: only hidden while JS runs and motion is allowed */
 .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.55s ease, transform 0.55s ease; }
@@ -548,6 +681,8 @@ mark {
   .btn:hover,
   .btn:active,
   .phone-tile:hover { transform: none; }
+  .js .marquee.is-running { overflow-x: auto; }
+  .js .marquee.is-running .marquee-track { animation: none; }
 }
 
 /* Fixes */
@@ -557,3 +692,4 @@ mark {
   .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .hero h1 { max-width: 12ch; }
 }
+.sticker--bl { left: -18px; bottom: 30px; }

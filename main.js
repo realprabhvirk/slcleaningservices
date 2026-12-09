@@ -93,31 +93,70 @@
     }
   }
 
-  /* Before and after slider. Only builds where real photos exist:
-     <div class="ba" data-ba><img class="ba-before" ...><img class="ba-after" ...></div> */
+  /* Before and after slider.
+     Markup: <div class="ba" data-ba> with .ba-layer.ba-before and .ba-layer.ba-after.
+     A native range input sits over the photo: drag anywhere, or Tab to it and use the arrow keys. */
+  var ARROWS = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.5 6 3.5 12l6 6V6Zm5 0v12l6-6-6-6Z"/></svg>';
+
   document.querySelectorAll("[data-ba]").forEach(function (box) {
-    var imgs = box.querySelectorAll("img");
-    if (imgs.length < 2) return;
+    if (!box.querySelector(".ba-before") || !box.querySelector(".ba-after")) return;
 
     var range = document.createElement("input");
     range.type = "range";
     range.min = "0";
     range.max = "100";
+    range.step = "1";
     range.value = "50";
     range.className = "ba-range";
-    range.setAttribute("aria-label", "Drag or use the arrow keys to compare before and after");
+    range.setAttribute("aria-label", box.getAttribute("data-label") || "Compare before and after cleaning");
 
     var handle = document.createElement("span");
     handle.className = "ba-handle";
     handle.setAttribute("aria-hidden", "true");
+    handle.innerHTML = '<span class="ba-knob">' + ARROWS + "</span>";
 
     var update = function () {
       box.style.setProperty("--ba", range.value + "%");
-      range.setAttribute("aria-valuetext", "Divider at " + range.value + " percent");
+      range.setAttribute("aria-valuetext", range.value + "% before, " + (100 - range.value) + "% after");
     };
     range.addEventListener("input", update);
     box.appendChild(range);
     box.appendChild(handle);
     update();
+  });
+
+  /* Scrolling strip of job photos.
+     Moves only when motion is allowed, pauses on hover, on keyboard focus and with the Pause button.
+     Under reduced motion it stays still and can be scrolled sideways instead. */
+  document.querySelectorAll(".marquee").forEach(function (reel) {
+    var track = reel.querySelector(".marquee-track");
+    var toggle = document.querySelector('[aria-controls="' + reel.id + '"]');
+    if (!track) return;
+
+    var start = function () {
+      var speed = parseFloat(reel.getAttribute("data-speed")) || 40; /* pixels per second */
+      reel.classList.add("is-running");
+      var half = track.scrollWidth / 2;
+      reel.style.setProperty("--dur", Math.max(20, Math.round(half / speed)) + "s");
+      if (toggle) toggle.hidden = false;
+    };
+    var stop = function () {
+      reel.classList.remove("is-running", "is-paused");
+      if (toggle) toggle.hidden = true;
+    };
+
+    if (!reduceMotion.matches) start();
+    if (reduceMotion.addEventListener) {
+      reduceMotion.addEventListener("change", function (e) { if (e.matches) { stop(); } else { start(); } });
+    }
+
+    if (toggle) {
+      toggle.addEventListener("click", function () {
+        var paused = toggle.getAttribute("aria-pressed") !== "true";
+        toggle.setAttribute("aria-pressed", paused ? "true" : "false");
+        toggle.querySelector(".reel-toggle-label").textContent = paused ? "Play" : "Pause";
+        reel.classList.toggle("is-paused", paused);
+      });
+    }
   });
 })();

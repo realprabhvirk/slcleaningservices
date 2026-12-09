@@ -141,12 +141,10 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html">
-        <!-- Logo is a square tile by client request. Do not round it into a circle. -->
         <picture>
-          <source type="image/webp" srcset="images/logo-square-64.webp 1x, images/logo-square-192.webp 2x">
-          <img class="logo-tile" src="images/logo-square-64.png" srcset="images/logo-square-64.png 1x, images/logo-square-192.png 2x" width="64" height="64" alt="SL Cleaning Services logo">
+          <source type="image/webp" srcset="images/logo-horizontal-320.webp 1x, images/logo-horizontal-640.webp 2x">
+          <img class="logo" src="images/logo-horizontal-320.png" srcset="images/logo-horizontal-320.png 1x, images/logo-horizontal-640.png 2x" width="320" height="92" alt="SL Cleaning Services, home">
         </picture>
-        <span class="brand-name">SL Cleaning Services<small>Logan Reserve, QLD</small></span>
       </a>
 
       <nav class="site-nav" id="site-nav" aria-label="Main">
@@ -181,7 +179,14 @@
           </div>
           <p class="hero-meta"><span>Open 6 days</span><span>Mon to Fri 8 am to 6 pm</span><span>Sat 9 am to 3 pm</span></p>
         </div>
-        <div class="photo-frame"><p class="sticker sticker--tl"><small>Couches from</small><strong>$55</strong></p><picture class="photo"><source type="image/webp" srcset="images/carpet-vacuum-patterned-carpet.webp"><img src="images/carpet-vacuum-patterned-carpet.jpg" width="1200" height="900" alt="Vacuum head working across a patterned carpet in a sunlit room" fetchpriority="high"></picture></div>
+        <figure class="ba-wrap">
+          <p class="sticker sticker--bl"><small>Couches from</small><strong>$55</strong></p>
+          <div class="ba" data-ba data-label="Drag to compare the lounge before and after cleaning">
+            <div class="ba-layer ba-before"><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-stain-before.webp"><img src="images/couch-blue-corner-lounge-stain-before.jpg" width="972" height="696" alt="Light blue fabric lounge before cleaning, with a large brown water mark across the left seat cushion" fetchpriority="high"></picture><p class="ba-label">Before</p></div>
+            <div class="ba-layer ba-after"><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-seats-after.webp"><img src="images/couch-blue-corner-lounge-seats-after.jpg" width="972" height="696" alt="The same light blue lounge after cleaning, seat cushions evenly coloured with no water mark" fetchpriority="high"></picture><p class="ba-label">After</p></div>
+          </div>
+          <figcaption class="ba-caption">Real job: a water mark on a light blue lounge. Same couch, same room. Drag to compare.</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -203,7 +208,7 @@
         </div>
         <ul class="board">
           <li class="reveal">
-            <picture class="thumb"><source type="image/webp" srcset="images/carpet-vacuum-patterned-carpet.webp"><img src="images/carpet-vacuum-patterned-carpet.jpg" width="96" height="96" alt="" loading="lazy" decoding="async"></picture>
+            <picture class="thumb"><source type="image/webp" srcset="images/carpet-grey-wand-stripes-halfway.webp"><img src="images/carpet-grey-wand-stripes-halfway.jpg" width="486" height="348" alt="" loading="lazy" decoding="async"></picture>
             <div>
               <h3><a href="services.html#carpet">Carpet cleaning</a></h3>
               <p>Bedrooms, living areas, hallways and stairs, cleaned in your home.</p>
@@ -211,7 +216,7 @@
             <p class="board-price"><small>from</small><strong>$88</strong><span>1 hour job</span></p>
           </li>
           <li class="reveal">
-            <picture class="thumb"><source type="image/webp" srcset="images/couch-upholstery-cleaning.webp"><img src="images/couch-upholstery-cleaning.jpg" width="96" height="96" alt="" loading="lazy" decoding="async"></picture>
+            <picture class="thumb"><source type="image/webp" srcset="images/couch-cream-fabric-cushion-halfway.webp"><img src="images/couch-cream-fabric-cushion-halfway.jpg" width="486" height="812" alt="" loading="lazy" decoding="async"></picture>
             <div>
               <h3><a href="services.html#couch-rug">Couch and rug cleaning</a></h3>
               <p>Fabric couches, lounges and rugs. Tell us the size, the price you hear is the price you pay.</p>
@@ -219,7 +224,7 @@
             <p class="board-price"><small>from</small><strong>$55</strong><span>1 hour job</span></p>
           </li>
           <li class="reveal">
-            <picture class="thumb"><source type="image/webp" srcset="images/high-pressure-cleaning-house.webp"><img src="images/high-pressure-cleaning-house.jpg" width="96" height="96" alt="" loading="lazy" decoding="async"></picture>
+            <picture class="thumb"><source type="image/webp" srcset="images/high-pressure-pavers-halfway.webp"><img src="images/high-pressure-pavers-halfway.jpg" width="486" height="608" alt="" loading="lazy" decoding="async"></picture>
             <div>
               <h3><a href="services.html#high-pressure">High pressure cleaning</a></h3>
               <p>Driveways, paths, patios and other hard outdoor surfaces.</p>
@@ -227,7 +232,7 @@
             <p class="board-price"><small>from</small><strong>$150</strong><span>1 hour job</span></p>
           </li>
           <li class="reveal">
-            <picture class="thumb"><source type="image/webp" srcset="images/bond-clean-kitchen-sink.webp"><img src="images/bond-clean-kitchen-sink.jpg" width="96" height="96" alt="" loading="lazy" decoding="async"></picture>
+            <picture class="thumb"><source type="image/webp" srcset="images/carpet-beige-living-room-wand-stripes-after.webp"><img src="images/carpet-beige-living-room-wand-stripes-after.jpg" width="486" height="608" alt="" loading="lazy" decoding="async"></picture>
             <div>
               <h3><a href="bond-cleaning.html">Bond cleaning</a></h3>
               <p>The full move-out clean, room by room, to the standard agents inspect for.</p>
@@ -239,9 +244,52 @@
       </div>
     </section>
 
+    <section class="reel" aria-labelledby="reel-title">
+      <div class="wrap reel-head">
+        <div>
+          <p class="kicker">Real jobs, real photos</p>
+          <h2 id="reel-title">Our recent work</h2>
+          <p>Couches, carpets and pavers from jobs around Logan. No stock photos.</p>
+        </div>
+        <button class="reel-toggle" type="button" aria-controls="reel" aria-pressed="false" hidden>
+          <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+          <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>
+          <span class="reel-toggle-label">Pause</span>
+        </button>
+      </div>
+      <div class="marquee" id="reel" data-speed="45">
+        <div class="marquee-track">
+          <ul class="marquee-group">
+            <li><picture><source type="image/webp" srcset="images/carpet-beige-living-room-wand-stripes-after.webp"><img src="images/carpet-beige-living-room-wand-stripes-after.jpg" width="486" height="608" alt="After: Empty beige living room carpet after steam cleaning, even wand stripes wall to wall" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-cream-fabric-cushion-halfway.webp"><img src="images/couch-cream-fabric-cushion-halfway.jpg" width="486" height="812" alt="Halfway: Cream couch cushion with one freshly cleaned square, visibly lighter than the rest" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-shutters-before.webp"><img src="images/couch-blue-corner-lounge-shutters-before.jpg" width="486" height="348" alt="Before: Light blue corner lounge beside plantation shutters before cleaning, water mark on the middle seat" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Before</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-beige-suede-chaise-before.webp"><img src="images/couch-beige-suede-chaise-before.jpg" width="240" height="448" alt="Before: Beige suede chaise before cleaning, pale blotchy marks across the seat" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Before</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-beige-suede-chaise-after.webp"><img src="images/couch-beige-suede-chaise-after.jpg" width="240" height="448" alt="After: The same beige suede chaise after cleaning, seat evenly coloured" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
+            <li><picture><source type="image/webp" srcset="images/high-pressure-pavers-halfway.webp"><img src="images/high-pressure-pavers-halfway.jpg" width="486" height="608" alt="Halfway: Pavers half pressure cleaned, bright clean pavers beside dark dirty ones, surface cleaner on the path" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
+            <li><picture><source type="image/webp" srcset="images/carpet-grey-wand-stripes-halfway.webp"><img src="images/carpet-grey-wand-stripes-halfway.jpg" width="486" height="348" alt="Halfway: Grey carpet with a clear line between the cleaned section and the section still to do" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-after.webp"><img src="images/couch-blue-corner-lounge-after.jpg" width="486" height="348" alt="After: Light blue corner lounge after cleaning, back cushions stood up to dry" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-beige-fabric-cushion-halfway.webp"><img src="images/couch-beige-fabric-cushion-halfway.jpg" width="486" height="812" alt="Halfway: Beige couch cushion mid-clean, a clean strip along the front and the upholstery tool in hand" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
+            <li><picture><source type="image/webp" srcset="images/carpet-grey-wand-halfway.webp"><img src="images/carpet-grey-wand-halfway.jpg" width="900" height="1200" alt="Halfway: Grey carpet mid-clean, lighter cleaned area with wand marks beside darker carpet still to do" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
+          </ul>
+          <ul class="marquee-group" aria-hidden="true">
+            <li><picture><source type="image/webp" srcset="images/carpet-beige-living-room-wand-stripes-after.webp"><img src="images/carpet-beige-living-room-wand-stripes-after.jpg" width="486" height="608" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-cream-fabric-cushion-halfway.webp"><img src="images/couch-cream-fabric-cushion-halfway.jpg" width="486" height="812" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-shutters-before.webp"><img src="images/couch-blue-corner-lounge-shutters-before.jpg" width="486" height="348" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Before</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-beige-suede-chaise-before.webp"><img src="images/couch-beige-suede-chaise-before.jpg" width="240" height="448" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Before</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-beige-suede-chaise-after.webp"><img src="images/couch-beige-suede-chaise-after.jpg" width="240" height="448" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
+            <li><picture><source type="image/webp" srcset="images/high-pressure-pavers-halfway.webp"><img src="images/high-pressure-pavers-halfway.jpg" width="486" height="608" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
+            <li><picture><source type="image/webp" srcset="images/carpet-grey-wand-stripes-halfway.webp"><img src="images/carpet-grey-wand-stripes-halfway.jpg" width="486" height="348" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-after.webp"><img src="images/couch-blue-corner-lounge-after.jpg" width="486" height="348" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
+            <li><picture><source type="image/webp" srcset="images/couch-beige-fabric-cushion-halfway.webp"><img src="images/couch-beige-fabric-cushion-halfway.jpg" width="486" height="812" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
+            <li><picture><source type="image/webp" srcset="images/carpet-grey-wand-halfway.webp"><img src="images/carpet-grey-wand-halfway.jpg" width="900" height="1200" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <section class="section on-black" aria-labelledby="bond-title">
       <div class="wrap feature">
-        <div class="reveal"><div class="photo-frame"><picture class="photo"><source type="image/webp" srcset="images/bond-clean-kitchen-sink.webp"><img src="images/bond-clean-kitchen-sink.jpg" width="1200" height="900" alt="Gloved hand spraying cleaner into a stainless steel kitchen sink" loading="lazy" decoding="async"></picture></div></div>
+        <div class="reveal"><div class="photo-frame photo-frame--tall"><picture class="photo photo--tall"><source type="image/webp" srcset="images/carpet-beige-living-room-wand-stripes-after.webp"><img src="images/carpet-beige-living-room-wand-stripes-after.jpg" width="486" height="608" alt="Empty beige living room carpet after steam cleaning, even wand stripes wall to wall" loading="lazy" decoding="async"></picture></div></div>
         <div class="reveal">
           <p class="kicker">Moving out?</p>
           <h2 id="bond-title">Bond cleans from <span class="y">$499</span></h2>
@@ -288,7 +336,7 @@
 
     <section class="section section--grey" aria-labelledby="about-title">
       <div class="wrap feature feature--flip">
-        <div class="reveal"><div class="photo-frame photo-frame--black"><picture class="photo"><source type="image/webp" srcset="images/rug-cleaning-white-rug.webp"><img src="images/rug-cleaning-white-rug.jpg" width="1200" height="900" alt="Cleaner running over a fluffy white rug on a timber floor" loading="lazy" decoding="async"></picture></div></div>
+        <div class="reveal"><div class="photo-frame photo-frame--tall photo-frame--black"><picture class="photo photo--tall"><source type="image/webp" srcset="images/carpet-grey-wand-halfway.webp"><img src="images/carpet-grey-wand-halfway.jpg" width="900" height="1200" alt="Grey carpet mid-clean, lighter cleaned area with wand marks beside darker carpet still to do" loading="lazy" decoding="async"></picture></div></div>
         <div class="reveal">
           <p class="kicker">Who we are</p>
           <h2 id="about-title">A local crew with <mark>straight prices</mark></h2>
@@ -341,10 +389,9 @@
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <!-- Logo is a square tile by client request. Do not round it into a circle. -->
           <picture>
-            <source type="image/webp" srcset="images/logo-square-192.webp">
-            <img class="footer-logo" src="images/logo-square-192.png" width="96" height="96" alt="SL Cleaning Services logo" loading="lazy">
+            <source type="image/webp" srcset="images/logo-horizontal-640.webp">
+            <img class="footer-logo" src="images/logo-horizontal-640.png" width="640" height="185" alt="SL Cleaning Services" loading="lazy">
           </picture>
           <p>Carpet, couch, rug, high pressure and bond cleaning. We come to you.</p>
         </div>
