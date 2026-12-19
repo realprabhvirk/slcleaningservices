@@ -34,8 +34,9 @@
     var nav = $('.site-nav');
     var pill = nav && $('.nav-pill', nav);
     if (!pill) return;
-    var links = $$('a', nav);
-    var current = $('a[aria-current="page"]', nav);
+    // Top-level links only: the services dropdown has its own hover style.
+    var links = $$('.site-nav__list > li > a', nav);
+    var current = $('.site-nav__list > li > a[aria-current="page"]', nav);
 
     function moveTo(link) {
       if (!link) { pill.style.setProperty('--pill-w', '0px'); return; }
@@ -70,7 +71,7 @@
     var header = $('.site-header');
     if (header && sheet.parentNode !== document.body) header.parentNode.insertBefore(sheet, header.nextSibling);
     // Everything behind the open menu is made inert so focus stays in header + menu.
-    var behind = $$('body > main, body > footer, body > .call-bar, body > .skip-link');
+    var behind = $$('body > main, body > footer, body > .fab, body > .skip-link');
 
     function isOpen() { return toggle.getAttribute('aria-expanded') === 'true'; }
     function setOpen(open, returnFocus) {
@@ -80,13 +81,27 @@
       document.documentElement.classList.toggle('menu-open', open);
       behind.forEach(function (el) { if (open) el.setAttribute('inert', ''); else el.removeAttribute('inert'); });
       if (open && motionOK()) {
-        window.gsap.fromTo($$('li, .menu-sheet__actions', sheet), { y: 28, opacity: 0 },
+        window.gsap.fromTo($$(':scope > ul > li, .menu-sheet__actions', sheet), { y: 28, opacity: 0 },
           { y: 0, opacity: 1, duration: .6, delay: .08, stagger: .06, ease: 'power3.out', clearProps: 'all' });
       }
       if (!open && returnFocus) toggle.focus();
     }
 
     toggle.addEventListener('click', function () { setOpen(!isOpen(), false); });
+    // Services sub-list inside the sheet.
+    $$('.sheet-group__btn', sheet).forEach(function (btn) {
+      var list = document.getElementById(btn.getAttribute('aria-controls'));
+      if (!list) return;
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') !== 'true';
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Hide services' : 'Show services');
+        list.hidden = !open;
+        if (open && motionOK()) {
+          window.gsap.fromTo($$('li', list), { y: 12, opacity: 0 }, { y: 0, opacity: 1, duration: .4, stagger: .035, ease: 'power3.out', clearProps: 'all' });
+        }
+      });
+    });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && isOpen()) setOpen(false, true);
     });
