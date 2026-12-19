@@ -52,6 +52,46 @@
     });
   }
 
+  /* Services dropdown: a button opens it (click, Enter or Space). On desktop it also opens on hover.
+     Escape or a click elsewhere closes it. Any link in the menu closes the mobile menu. */
+  var subToggles = Array.prototype.slice.call(document.querySelectorAll(".sub-toggle"));
+  var closeSubs = function (except) {
+    subToggles.forEach(function (b) { if (b !== except) b.setAttribute("aria-expanded", "false"); });
+  };
+  subToggles.forEach(function (b) {
+    var li = b.parentNode;
+    b.addEventListener("click", function () {
+      var open = b.getAttribute("aria-expanded") !== "true";
+      closeSubs(b);
+      b.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    li.addEventListener("mouseleave", function () {
+      if (window.innerWidth >= 900) b.setAttribute("aria-expanded", "false");
+    });
+    li.addEventListener("focusout", function (e) {
+      if (window.innerWidth >= 900 && !li.contains(e.relatedTarget)) b.setAttribute("aria-expanded", "false");
+    });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var open = subToggles.filter(function (b) { return b.getAttribute("aria-expanded") === "true"; })[0];
+    if (open && window.innerWidth >= 900) { open.setAttribute("aria-expanded", "false"); open.focus(); }
+  });
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest || !e.target.closest(".has-sub")) closeSubs(null);
+  });
+  if (nav) {
+    nav.addEventListener("click", function (e) {
+      if (!e.target.closest || !e.target.closest("a") || !toggle) return;
+      if (toggle.getAttribute("aria-expanded") === "true") {
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open menu");
+        nav.classList.remove("is-open");
+        closeSubs(null);
+      }
+    });
+  }
+
   /* Smooth scroll for on-page anchors, off under reduced motion */
   document.addEventListener("click", function (e) {
     var link = e.target.closest ? e.target.closest('a[href^="#"]') : null;
