@@ -110,8 +110,7 @@ mark {
 .steps li,
 .checklist > li,
 .jump a,
-.reel-toggle,
-.call-bar {
+.reel-toggle {
   position: relative;
   background: rgba(255, 255, 255, 0.72);
   -webkit-backdrop-filter: blur(18px) saturate(1.6);
@@ -122,8 +121,7 @@ mark {
 .board::after,
 .box::after,
 .steps li::after,
-.checklist > li::after,
-.call-bar::after {
+.checklist > li::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -142,10 +140,10 @@ mark {
   color: var(--white);
 }
 @media (prefers-reduced-transparency: reduce) {
-  .glass, .board, .box, .steps li, .checklist > li, .jump a, .reel-toggle, .call-bar, .site-header { background: var(--white); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .glass, .board, .box, .steps li, .checklist > li, .jump a, .reel-toggle, .site-header { background: var(--white); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .glass, .board, .box, .steps li, .checklist > li, .jump a, .reel-toggle, .call-bar, .site-header { background: rgba(255, 255, 255, 0.96); }
+  .glass, .board, .box, .steps li, .checklist > li, .jump a, .reel-toggle, .site-header { background: rgba(255, 255, 255, 0.96); }
 }
 
 /* ---------- Sections. Soft yellow glows sit behind the glass so the frosting reads. ---------- */
@@ -345,26 +343,59 @@ mark {
 }
 
 /* ---------- Mobile call and text bar, stuck to the bottom of the screen ---------- */
-.call-bar { display: none; }
-@media (max-width: 899px) {
-  :root { --bar-h: calc(88px + env(safe-area-inset-bottom, 0px)); }
-  .call-bar {
-    position: fixed;
-    left: 12px;
-    right: 12px;
-    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
-    z-index: 60;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-    padding: 7px;
-    border-radius: var(--pill);
-    background: rgba(255, 255, 255, 0.9);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 18px 40px -12px rgba(11, 11, 11, 0.45);
-  }
-  .call-bar .btn { min-height: 54px; font-size: 1.1rem; box-shadow: none; }
-  .call-bar .btn:hover { transform: none; }
+/* ---------- Floating contact buttons: call on the left (phones), WhatsApp and Messenger on the right ---------- */
+@media (max-width: 899px) { :root { --bar-h: calc(84px + env(safe-area-inset-bottom, 0px)); } }
+.fab { position: fixed; inset: auto 0 0 0; z-index: 60; pointer-events: none; }
+.fab-btn {
+  position: fixed; bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%;
+  background: var(--white); pointer-events: auto;
+  box-shadow: 0 14px 30px -10px rgba(11, 11, 11, 0.45), 0 2px 6px rgba(11, 11, 11, 0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
+.fab-btn:hover { transform: translateY(-3px) scale(1.04); }
+.fab-btn svg { width: 34px; height: 34px; }
+.fab-btn--call { left: 16px; background: var(--yellow); color: var(--black); box-shadow: var(--shadow-yellow), 0 2px 6px rgba(11, 11, 11, 0.1); }
+.fab-btn--call svg { width: 28px; height: 28px; fill: currentColor; }
+.fab-btn--wa { right: 16px; bottom: calc(90px + env(safe-area-inset-bottom, 0px)); }
+.fab-btn--wa svg { fill: #25D366; }
+.fab-btn--ms { right: 16px; }
+.fab-btn--ms svg { width: 32px; height: 32px; }
+@media (min-width: 900px) {
+  .fab-btn--call { display: none; } /* the header has the number on bigger screens */
+  .fab-btn--wa { right: 24px; bottom: 104px; }
+  .fab-btn--ms { right: 24px; bottom: 28px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fab-btn { animation: fab-in 0.45s cubic-bezier(0.3, 1.5, 0.5, 1) both 0.4s; }
+  .fab-btn--wa { animation-delay: 0.5s; }
+  .fab-btn--ms { animation-delay: 0.6s; }
+  @keyframes fab-in { from { opacity: 0; transform: scale(0.4); } }
+}
+
+/* Social icons in brand colours */
+.soc { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; color: var(--white); }
+.soc svg { width: 22px; height: 22px; fill: currentColor; }
+.soc--fb { background: #0866FF; }
+.soc--fb svg { width: 44px; height: 44px; } /* the Facebook mark is its own circle */
+.soc--ms { background: linear-gradient(45deg, #0099FF, #A033FF 60%, #FF5280 90%, #FF7061); }
+.soc--wa { background: #25D366; }
+.soc--ig { background: radial-gradient(circle at 30% 107%, #FDF497 0%, #FDF497 5%, #FD5949 45%, #D6249F 60%, #285AEB 90%); }
+.soc--ig svg { fill: none; }
+.soc--ig svg circle:last-child { fill: currentColor; }
+.soc--yt { background: #FF0000; }
+.soc--yt svg { width: 24px; height: 24px; }
+.socials { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; margin: 1.25rem 0 0; padding: 0; }
+.site-footer .socials li { margin: 0; }
+.socials a { transition: transform 0.15s ease; }
+.socials a:hover { transform: translateY(-3px); }
+.social-list { list-style: none; margin: 0 0 1em; padding: 0; }
+.social-list li + li { margin-top: 0.5rem; }
+.social-list a { display: inline-flex; align-items: center; gap: 0.75rem; font-weight: 700; color: var(--black); text-decoration: none; }
+.social-list a:hover { text-decoration: underline; }
+.social-list .soc { width: 38px; height: 38px; }
+.social-list .soc--fb svg { width: 38px; height: 38px; }
+.social-list .soc svg { width: 19px; height: 19px; }
 
 /* ---------- Photos: rounded, soft shadow, soft yellow block behind ---------- */
 .photo {
@@ -689,6 +720,9 @@ mark {
 .phone-tile span { display: block; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.85rem; }
 .phone-tile strong { display: block; font-size: clamp(2rem, 6vw, 2.8rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
 .phone-tile--white { background: rgba(255, 255, 255, 0.85); box-shadow: var(--shadow); border: 1px solid var(--line); }
+.phone-tile--wa { background: #25D366; box-shadow: 0 14px 30px -12px rgba(37, 211, 102, 0.75); }
+.phone-tile--wa span { display: flex; align-items: center; gap: 0.45rem; }
+.phone-tile--wa span svg { width: 1.3em; height: 1.3em; fill: currentColor; }
 
 /* ---------- Footer ---------- */
 .site-footer {
