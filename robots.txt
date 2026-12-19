@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-# Replace YOUR-DOMAIN with the confirmed domain before launch.
-Sitemap: https://YOUR-DOMAIN/sitemap.xml

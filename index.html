@@ -1,538 +1,545 @@
 <!DOCTYPE html>
-<html lang="en-AU" class="no-js">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Carpet, Couch and Bond Cleaning in Logan | SL Cleaning Services</title>
-  <meta name="description" content="Carpet steam cleaning from $88, couches from $99, bond cleans from $249, plus pest control, tile and grout and pressure cleaning across Brisbane, Logan and the Gold Coast. Call 0405 084 108.">
-  <!-- Add <link rel="canonical" href="https://YOUR-DOMAIN/"> once the domain is confirmed. -->
-  <meta name="theme-color" content="#0B0B0B">
-  <link rel="icon" href="images/favicon.ico" sizes="32x32">
-  <link rel="icon" href="images/logo-square-192.png" type="image/png" sizes="192x192">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SL Cleaning Services | Carpet, Couch, Bond &amp; Pressure Cleaning, Pest Control, Logan</title>
+  <meta name="description" content="Mobile carpet, couch and rug steam cleaning, bond cleaning, high pressure cleaning and pest control in Logan, Brisbane and surrounding areas. 4.9 stars from 133 Google reviews. Call or text 0405 084 108.">
+  <meta name="theme-color" content="#121110">
+
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="images/favicon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
+  <!-- Social cards. Uses the live pages.dev address; change these URLs if the site moves to its own domain. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SL Cleaning Services">
-  <meta property="og:locale" content="en_AU">
-  <meta property="og:title" content="Carpet, Couch and Bond Cleaning in Logan | SL Cleaning Services">
-  <meta property="og:description" content="Carpet steam cleaning from $88, couches from $99, bond cleans from $249, plus pest control, tile and grout and pressure cleaning across Brisbane, Logan and the Gold Coast. Call 0405 084 108.">
-  <meta property="og:image" content="images/og-image.jpg">
+  <meta property="og:title" content="SL Cleaning Services | Carpet, Couch, Bond &amp; Pressure Cleaning, Pest Control, Logan">
+  <meta property="og:description" content="We come to your place. Carpet, couch and rug cleaning, bond cleaning, high pressure cleaning and pest control across Logan and Brisbane. Call or text 0405 084 108.">
+  <meta property="og:image" content="https://slcleaningservices.pages.dev/images/og-logo-v2.jpg">
+  <meta property="og:url" content="https://slcleaningservices.pages.dev/">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="SL Cleaning Services logo with prices: carpets from $88, couches and rugs from $55, bond cleans from $499.">
+  <meta property="og:image:alt" content="SL Cleaning Services logo">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Carpet, Couch and Bond Cleaning in Logan | SL Cleaning Services">
-  <meta name="twitter:description" content="Carpet steam cleaning from $88, couches from $99, bond cleans from $249, plus pest control, tile and grout and pressure cleaning across Brisbane, Logan and the Gold Coast. Call 0405 084 108.">
-  <meta name="twitter:image" content="images/og-image.jpg">
+  <meta name="twitter:title" content="SL Cleaning Services | Carpet, Couch, Bond &amp; Pressure Cleaning, Pest Control, Logan">
+  <meta name="twitter:description" content="We come to your place. Carpet, couch and rug cleaning, bond cleaning, high pressure cleaning and pest control across Logan and Brisbane.">
+  <meta name="twitter:image" content="https://slcleaningservices.pages.dev/images/og-logo-v2.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
-  <script src="main.js" defer></script>
+  <script src="main.js"></script>
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+
+  <!-- No street address, ABN, opening hours or aggregateRating, on purpose (brief 4.10). -->
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "HouseCleaningService",
-  "name": "SL Cleaning Services",
-  "description": "Carpet and upholstery, bond and house, pest and flea, tile, grout and pressure, and commercial cleaning across Brisbane, Logan and the Gold Coast. Based at Logan Reserve, QLD.",
-  "logo": "images/logo-square-512.png",
-  "image": "images/og-image.jpg",
-  "telephone": "+61405084108",
-  "email": "slcleaningserviceaud@gmail.com",
-  "contactPoint": [
-    {
-      "@type": "ContactPoint",
-      "telephone": "+61405084108",
-      "contactType": "customer service",
-      "areaServed": "AU"
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "SL Cleaning Services",
+    "url": "https://slcleaningservices.pages.dev/",
+    "logo": "https://slcleaningservices.pages.dev/images/logo/sl-logo-horizontal-192.png",
+    "image": "https://slcleaningservices.pages.dev/images/og-image.jpg",
+    "description": "Mobile carpet, couch and rug steam cleaning, bond cleaning, high pressure cleaning and pest control, based in Logan Reserve.",
+    "telephone": "+61405084108",
+    "contactPoint": [{ "@type": "ContactPoint", "telephone": "+61466986000", "contactType": "customer service" }],
+    "areaServed": "Logan, Brisbane and surrounding areas",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Logan Reserve",
+      "addressRegion": "QLD",
+      "postalCode": "4133",
+      "addressCountry": "AU"
     },
-    {
-      "@type": "ContactPoint",
-      "telephone": "+61466986000",
-      "contactType": "customer service",
-      "areaServed": "AU"
-    }
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Logan Reserve",
-    "addressRegion": "QLD",
-    "postalCode": "4133",
-    "addressCountry": "AU"
-  },
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "Logan"
-    },
-    {
-      "@type": "City",
-      "name": "Brisbane"
-    },
-    {
-      "@type": "City",
-      "name": "Gold Coast"
-    }
-  ],
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "08:00",
-      "closes": "18:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": "09:00",
-      "closes": "15:00"
-    }
-  ],
-  "priceRange": "From A$39",
-  "makesOffer": [
-    {
-      "@type": "Offer",
-      "name": "Carpet steam cleaning",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "minPrice": 88,
-        "priceCurrency": "AUD"
-      }
-    },
-    {
-      "@type": "Offer",
-      "name": "Couch steam cleaning",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "minPrice": 99,
-        "priceCurrency": "AUD"
-      }
-    },
-    {
-      "@type": "Offer",
-      "name": "Rug steam cleaning",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "minPrice": 39,
-        "priceCurrency": "AUD"
-      }
-    },
-    {
-      "@type": "Offer",
-      "name": "Bond cleaning",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "minPrice": 249,
-        "priceCurrency": "AUD"
-      }
-    },
-    {
-      "@type": "Offer",
-      "name": "Oven cleaning",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "minPrice": 60,
-        "priceCurrency": "AUD"
-      }
-    },
-    {
-      "@type": "Offer",
-      "name": "General pest control",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "minPrice": 149,
-        "priceCurrency": "AUD"
-      }
-    },
-    {
-      "@type": "Offer",
-      "name": "Flea treatment",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "minPrice": 99,
-        "priceCurrency": "AUD"
-      }
-    },
-    {
-      "@type": "Offer",
-      "name": "Tile and grout cleaning",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "minPrice": 99,
-        "priceCurrency": "AUD"
-      }
-    },
-    {
-      "@type": "Offer",
-      "name": "Driveway pressure washing",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "minPrice": 99,
-        "priceCurrency": "AUD"
-      }
-    },
-    {
-      "@type": "Offer",
-      "name": "Gutter cleaning",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "minPrice": 149,
-        "priceCurrency": "AUD"
-      }
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/profile.php?id=61553657351819",
-    "https://www.instagram.com/slcleanings/",
-    "https://www.youtube.com/@slcleaningservice"
-  ]
-}
+    "sameAs": ["https://maps.google.com/?cid=13477108250192076361", "https://www.instagram.com/slcleanings/"]
+  }
   </script>
-</head><body>
+</head>
+<body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="index.html">
-        <picture>
-          <source type="image/webp" srcset="images/logo-horizontal-320.webp 1x, images/logo-horizontal-640.webp 2x">
-          <img class="logo" src="images/logo-horizontal-320.png" srcset="images/logo-horizontal-320.png 1x, images/logo-horizontal-640.png 2x" width="320" height="92" alt="SL Cleaning Services, home">
-        </picture>
+    <div class="nav-shell glass">
+      <!-- Client's horizontal logo (supplied as a screenshot 10 Dec 2026; upscaled with EDSR, white background removed, padded). -->
+      <a class="wordmark" href="index.html" aria-label="SL Cleaning Services, home">
+        <picture><source type="image/webp" srcset="images/logo/sl-logo-horizontal-96.webp 1x, images/logo/sl-logo-horizontal-192.webp 2x"><img class="wordmark__logo" src="images/logo/sl-logo-horizontal-96.png" srcset="images/logo/sl-logo-horizontal-96.png 1x, images/logo/sl-logo-horizontal-192.png 2x" width="316" height="96" alt=""></picture>
       </a>
-
-      <nav class="site-nav" id="site-nav" aria-label="Main">
-        <ul>
+      <!-- Menu items are the owner's list (12 Dec 2026). -->
+      <nav class="site-nav" aria-label="Main">
+        <span class="nav-pill" aria-hidden="true"></span>
+        <ul class="site-nav__list">
           <li><a href="index.html" aria-current="page">Home</a></li>
-          <li class="has-sub">
-            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="nav-services">Services<svg class="chev" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            <ul class="sub" id="nav-services">
-            <li><a href="services.html#carpet-upholstery">Carpet &amp; upholstery<small>from $88</small></a></li>
-            <li><a href="bond-cleaning.html">Bond cleaning<small>from $249</small></a></li>
-            <li><a href="services.html#pest">Pest control &amp; flea<small>from $99</small></a></li>
-            <li><a href="services.html#tile-pressure">Tile, grout &amp; pressure<small>from $99</small></a></li>
-            <li><a href="services.html#commercial">Commercial &amp; builders<small>free quote</small></a></li>
-            <li><a href="services.html#packages">Special packages<small>from $149</small></a></li>
-              <li class="sub-all"><a href="services.html">All services and prices</a></li>
-            </ul>
-          </li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Our services</a></li>
+          <li><a href="results.html">Before &amp; after</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="areas.html">Service areas</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
-
-      <a class="ig-link" href="https://www.instagram.com/slcleanings/" rel="noopener noreferrer" aria-label="SL Cleaning Services on Instagram">
-        <span class="ig-badge"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg></span><span class="ig-text">Instagram</span>
+      <a class="insta-btn" href="https://www.instagram.com/slcleanings/" target="_blank" rel="noopener" aria-label="SL Cleaning Services on Instagram (opens in a new tab)">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="insta-btn__dot" cx="17.4" cy="6.6" r="1.1"/></svg>
       </a>
-
-      <a class="btn btn-yellow header-call" href="tel:+61405084108" aria-label="Call SL Cleaning Services on 0405 084 108">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="call-long">0405 084 108</span><span class="call-short">Call</span>
-      </a>
-
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-        <span class="nav-toggle-bars"></span>
+      <a class="btn btn--call header-call" href="quote.html">Get a quote</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-sheet" aria-label="Open menu">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
+      <div class="menu-sheet glass" id="menu-sheet" hidden>
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Our services</a></li>
+          <li><a href="results.html">Before &amp; after</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="areas.html">Service areas</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-sheet__actions">
+          <a class="btn btn--call menu-sheet__quote" href="quote.html">Get a quote</a>
+          <a class="btn btn--call" href="tel:+61405084108">Call</a>
+          <a class="btn btn--call" href="sms:+61405084108">Text</a>
+        </div>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div>
-          <p class="kicker">Brisbane, Logan and Gold Coast</p>
-          <h1 id="hero-title">Dirty carpets. Stained couches. <mark>Sorted.</mark></h1>
-          <p class="lede">Carpets from $88, couches from $99, bond cleans from $249. A local crew from Logan Reserve. We come to you, and you get the price before we start.</p>
-          <div class="btn-row">
-            <a class="btn btn-yellow btn-lg" href="tel:+61405084108"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 0405 084 108</a>
-            <a class="btn btn-lg" href="#prices">See the price list</a>
-          </div>
-          <p class="hero-meta"><span>Open 6 days</span><span>Mon to Fri 8 am to 6 pm</span><span>Sat 9 am to 3 pm</span></p>
-        </div>
-        <figure class="ba-wrap">
-          <p class="sticker sticker--bl"><small>Couches from</small><strong>$99</strong></p>
-          <div class="ba" data-ba data-label="Drag to compare the lounge before and after cleaning">
-            <div class="ba-layer ba-before"><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-stain-before.webp"><img src="images/couch-blue-corner-lounge-stain-before.jpg" width="972" height="696" alt="Light blue fabric lounge before cleaning, with a large brown water mark across the left seat cushion" fetchpriority="high"></picture><p class="ba-label">Before</p></div>
-            <div class="ba-layer ba-after"><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-seats-after.webp"><img src="images/couch-blue-corner-lounge-seats-after.jpg" width="972" height="696" alt="The same light blue lounge after cleaning, seat cushions evenly coloured with no water mark" fetchpriority="high"></picture><p class="ba-label">After</p></div>
-          </div>
-          <figcaption class="ba-caption">Real job: a water mark on a light blue lounge. Same couch, same room. Drag to compare.</figcaption>
-        </figure>
+
+    <!-- 1. Hero: the before/after slider in a window that opens from a hairline -->
+    <section class="hero on-dark" aria-labelledby="hero-title">
+      <!-- Decorative background loop (free background video), recoloured gold on black to match the logo, and blended into the hero.
+           Starts only when motion is allowed (main.js); the poster frame shows otherwise. Not a job photo. -->
+      <div class="hero__media" aria-hidden="true">
+        <video class="hero__video" muted loop playsinline preload="metadata" poster="media/hero-gold-poster.jpg" tabindex="-1">
+          <source src="media/hero-gold.webm" type="video/webm">
+          <source src="media/hero-gold.mp4" type="video/mp4">
+        </video>
       </div>
-    </section>
-
-    <div class="strip" aria-label="What we clean">
-      <ul>
-        <li>Carpets</li>
-        <li>Couches</li>
-        <li>Rugs</li>
-        <li>Driveways</li>
-        <li>Bond cleans</li>
-        <li>Pest control</li>
-        <li>Tile and grout</li>
-        <li>Offices</li>
-      </ul>
-    </div>
-
-    <section class="section section--grey" id="prices" aria-labelledby="prices-title">
-      <div class="wrap">
-        <div class="board-head">
-          <h2 id="prices-title">The price list</h2>
-          <p>Tell us the size on the phone and we confirm the price before anything is booked.</p>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <h1 id="hero-title">
+            <span class="line" data-in="hero">Carpet, couch, rug,</span>
+            <span class="line" data-in="hero">bond &amp; pressure</span>
+            <span class="line" data-in="hero"><span class="gold-shine">cleaning in Logan.</span></span>
+          </h1>
+          <p class="hero__lead" data-in="hero">We come to your place, and we do pest control too. Call or text for a quote.</p>
+          <div class="hero__actions" data-in="hero">
+            <a class="btn btn--call btn--magnetic" href="tel:+61405084108">Call <span class="phone">0405 084 108</span></a>
+            <a class="btn btn--glass glass glass--dark" href="quote.html#book-title">Book online</a>
+            <a class="btn btn--glass glass glass--dark" href="results.html">See more results
+              <span class="btn__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></span>
+            </a>
+          </div>
         </div>
-        <ul class="board">
-          <li class="reveal">
-            <picture class="thumb"><source type="image/webp" srcset="images/carpet-grey-wand-stripes-halfway.webp"><img src="images/carpet-grey-wand-stripes-halfway.jpg" width="486" height="348" alt="" loading="lazy" decoding="async"></picture>
-            <div>
-              <h3><a href="services.html#carpet">Carpet cleaning</a></h3>
-              <p>Bedrooms, living areas, hallways and stairs, cleaned in your home.</p>
+
+        <figure class="hero__slider" data-in="hero-frame">
+          <!-- Real before/after of one job (Google thumbnails, enlarged with EDSR super-resolution and light sharpening, identical on both sides; see images/manifest.json).
+               Swap in a full-size pair from the client when available: same spot, before and after. -->
+          <div class="ba" data-ba>
+            <!-- Plain-flow order without JS: after first, before underneath. -->
+            <div class="ba__layer ba__layer--after">
+              <picture>
+                <source type="image/webp" srcset="images/featured/couch-blue-corner-lounge-seats-after.webp">
+                <img src="images/featured/couch-blue-corner-lounge-seats-after.jpg" width="972" height="696" fetchpriority="high"
+                     alt="The same light blue lounge after cleaning: seat cushions evenly coloured with no water mark, back cushions propped up to dry.">
+              </picture>
+              <span class="ba__label ba__label--after glass">After</span>
             </div>
-            <p class="board-price"><small>from</small><strong>$88</strong><span>1 hour job</span></p>
+            <div class="ba__layer ba__layer--before">
+              <picture>
+                <source type="image/webp" srcset="images/featured/couch-blue-corner-lounge-stain-before.webp">
+                <img src="images/featured/couch-blue-corner-lounge-stain-before.jpg" width="972" height="696"
+                     alt="Light blue fabric lounge before cleaning, with a large brown water mark across the left seat cushion.">
+              </picture>
+              <span class="ba__label ba__label--before glass">Before</span>
+            </div>
+            <input class="ba__range" type="range" min="0" max="100" step="1" value="50"
+                   aria-label="Drag to compare before and after cleaning" aria-valuetext="Showing 50% after" hidden>
+            <span class="ba__handle" aria-hidden="true">
+              <span class="ba__knob glass"><svg viewBox="0 0 24 24" focusable="false"><path d="M9.5 6 3.5 12l6 6V6Zm5 0v12l6-6-6-6Z"/></svg></span>
+            </span>
+          </div>
+          <figcaption class="ba__caption">Drag to compare.</figcaption>
+        </figure>
+
+        <ul class="proof hero__proof" aria-label="About SL Cleaning Services">
+          <li class="proof__item glass glass--dark" data-in="hero">
+            <!-- Rating checked 8 Dec 2026. Update before launch. -->
+            <p class="proof__big"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.4l-6.1 3.5 1.5-6.8-5.2-4.6 6.9-.7z"/></svg><span data-count="4.9" data-decimals="1">4.9</span></p>
+            <p class="proof__small">on Google, from <a href="https://search.google.com/local/reviews?placeid=ChIJMUsGCsRBkWsRSV4vfIxOCLs">133 reviews</a></p>
           </li>
-          <li class="reveal">
-            <picture class="thumb"><source type="image/webp" srcset="images/couch-cream-fabric-cushion-halfway.webp"><img src="images/couch-cream-fabric-cushion-halfway.jpg" width="486" height="812" alt="" loading="lazy" decoding="async"></picture>
-            <div>
-              <h3><a href="services.html#couch-rug">Couch and rug cleaning</a></h3>
-              <p>2, 3 and 4 seater couches from $99, rugs from $39. Tell us the size, the price you hear is the price you pay.</p>
-            </div>
-            <p class="board-price"><small>from</small><strong>$39</strong><span>1 hour job</span></p>
+          <li class="proof__item glass glass--dark" data-in="hero">
+            <!-- Google's own "5+ years in business" badge. Switch to "Since 2020" only once the client confirms the founding year (4.12, item 4). -->
+            <p class="proof__big"><span data-count="5">5</span>+ yrs</p>
+            <p class="proof__small">in business, based in Logan Reserve</p>
           </li>
-          <li class="reveal">
-            <picture class="thumb"><source type="image/webp" srcset="images/high-pressure-pavers-halfway.webp"><img src="images/high-pressure-pavers-halfway.jpg" width="486" height="608" alt="" loading="lazy" decoding="async"></picture>
-            <div>
-              <h3><a href="services.html#tile-pressure">Pressure, tile and grout cleaning</a></h3>
-              <p>Driveways, garages, patios, tiles and grout, plus gutters and house exteriors.</p>
-            </div>
-            <p class="board-price"><small>from</small><strong>$99</strong><span>1 hour job</span></p>
-          </li>
-          <li class="reveal">
-            <picture class="thumb"><source type="image/webp" srcset="images/carpet-beige-living-room-wand-stripes-after.webp"><img src="images/carpet-beige-living-room-wand-stripes-after.jpg" width="486" height="608" alt="" loading="lazy" decoding="async"></picture>
-            <div>
-              <h3><a href="bond-cleaning.html">Bond cleaning</a></h3>
-              <p>1 bedroom from $249 up to 4 bedrooms from $649. Room by room, to the standard agents inspect for.</p>
-            </div>
-            <p class="board-price"><small>from</small><strong>$249</strong><span>2 hour job</span></p>
+          <li class="proof__item glass glass--dark" data-in="hero">
+            <p class="proof__big">Mobile</p>
+            <p class="proof__small">We come to you, across Logan and Brisbane</p>
           </li>
         </ul>
-        <p class="board-note">From prices. Final quote depends on size and condition, confirmed before we start.</p>
-        <div class="more-svc">
-          <p><strong>Plus pest and flea treatment, commercial and builders cleans, and package deals from $149.</strong></p>
-          <a class="btn btn-black" href="services.html">See every service and price</a>
-        </div>
       </div>
     </section>
 
-    <section class="reel" aria-labelledby="reel-title">
-      <div class="wrap reel-head">
+    <!-- 2. Strip of real job photos: drifts slowly, and can be swiped or dragged by hand (no drift under reduced motion). -->
+    <section class="strip" aria-labelledby="strip-title">
+      <div class="wrap strip__head" data-in>
         <div>
-          <p class="kicker">Real jobs, real photos</p>
-          <h2 id="reel-title">Our recent work</h2>
-          <p>Couches, carpets and pavers from jobs around Logan. No stock photos.</p>
+          <h2 id="strip-title">Photos</h2>
         </div>
-        <button class="reel-toggle" type="button" aria-controls="reel" aria-pressed="false" hidden>
-          <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
-          <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>
-          <span class="reel-toggle-label">Pause</span>
-        </button>
       </div>
-      <div class="marquee" id="reel" data-speed="45">
-        <div class="marquee-track">
-          <ul class="marquee-group">
-            <li><picture><source type="image/webp" srcset="images/carpet-beige-living-room-wand-stripes-after.webp"><img src="images/carpet-beige-living-room-wand-stripes-after.jpg" width="486" height="608" alt="After: Empty beige living room carpet after steam cleaning, even wand stripes wall to wall" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-cream-fabric-cushion-halfway.webp"><img src="images/couch-cream-fabric-cushion-halfway.jpg" width="486" height="812" alt="Halfway: Cream couch cushion with one freshly cleaned square, visibly lighter than the rest" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-shutters-before.webp"><img src="images/couch-blue-corner-lounge-shutters-before.jpg" width="486" height="348" alt="Before: Light blue corner lounge beside plantation shutters before cleaning, water mark on the middle seat" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Before</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-beige-suede-chaise-before.webp"><img src="images/couch-beige-suede-chaise-before.jpg" width="240" height="448" alt="Before: Beige suede chaise before cleaning, pale blotchy marks across the seat" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Before</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-beige-suede-chaise-after.webp"><img src="images/couch-beige-suede-chaise-after.jpg" width="240" height="448" alt="After: The same beige suede chaise after cleaning, seat evenly coloured" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
-            <li><picture><source type="image/webp" srcset="images/high-pressure-pavers-halfway.webp"><img src="images/high-pressure-pavers-halfway.jpg" width="486" height="608" alt="Halfway: Pavers half pressure cleaned, bright clean pavers beside dark dirty ones, surface cleaner on the path" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
-            <li><picture><source type="image/webp" srcset="images/carpet-grey-wand-stripes-halfway.webp"><img src="images/carpet-grey-wand-stripes-halfway.jpg" width="486" height="348" alt="Halfway: Grey carpet with a clear line between the cleaned section and the section still to do" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-after.webp"><img src="images/couch-blue-corner-lounge-after.jpg" width="486" height="348" alt="After: Light blue corner lounge after cleaning, back cushions stood up to dry" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-beige-fabric-cushion-halfway.webp"><img src="images/couch-beige-fabric-cushion-halfway.jpg" width="486" height="812" alt="Halfway: Beige couch cushion mid-clean, a clean strip along the front and the upholstery tool in hand" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
-            <li><picture><source type="image/webp" srcset="images/carpet-grey-wand-halfway.webp"><img src="images/carpet-grey-wand-halfway.jpg" width="900" height="1200" alt="Halfway: Grey carpet mid-clean, lighter cleaned area with wand marks beside darker carpet still to do" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
-          </ul>
-          <ul class="marquee-group" aria-hidden="true">
-            <li><picture><source type="image/webp" srcset="images/carpet-beige-living-room-wand-stripes-after.webp"><img src="images/carpet-beige-living-room-wand-stripes-after.jpg" width="486" height="608" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-cream-fabric-cushion-halfway.webp"><img src="images/couch-cream-fabric-cushion-halfway.jpg" width="486" height="812" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-shutters-before.webp"><img src="images/couch-blue-corner-lounge-shutters-before.jpg" width="486" height="348" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Before</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-beige-suede-chaise-before.webp"><img src="images/couch-beige-suede-chaise-before.jpg" width="240" height="448" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Before</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-beige-suede-chaise-after.webp"><img src="images/couch-beige-suede-chaise-after.jpg" width="240" height="448" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
-            <li><picture><source type="image/webp" srcset="images/high-pressure-pavers-halfway.webp"><img src="images/high-pressure-pavers-halfway.jpg" width="486" height="608" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
-            <li><picture><source type="image/webp" srcset="images/carpet-grey-wand-stripes-halfway.webp"><img src="images/carpet-grey-wand-stripes-halfway.jpg" width="486" height="348" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-blue-corner-lounge-after.webp"><img src="images/couch-blue-corner-lounge-after.jpg" width="486" height="348" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">After</p></li>
-            <li><picture><source type="image/webp" srcset="images/couch-beige-fabric-cushion-halfway.webp"><img src="images/couch-beige-fabric-cushion-halfway.jpg" width="486" height="812" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
-            <li><picture><source type="image/webp" srcset="images/carpet-grey-wand-halfway.webp"><img src="images/carpet-grey-wand-halfway.jpg" width="900" height="1200" alt="" decoding="async"></picture><p class="marquee-tag" aria-hidden="true">Halfway</p></li>
+      <div class="marquee" data-speed="38" tabindex="0" role="region" aria-label="Job photos. Swipe or use the arrow keys to scroll.">
+        <div class="marquee__track">
+          <ul class="marquee__group">
+            <li><picture><source type="image/webp" srcset="images/featured/carpet-beige-living-room-wand-stripes-after.webp"><img src="images/featured/carpet-beige-living-room-wand-stripes-after.jpg" width="972" height="1216" loading="lazy" alt="Beige living room carpet with fresh wand stripes."></picture><span class="marquee__tag glass">After</span></li>
+            <li><picture><source type="image/webp" srcset="images/results/couch-cream-fabric-cushion-halfway.webp"><img src="images/results/couch-cream-fabric-cushion-halfway.jpg" width="972" height="1624" loading="lazy" alt="Cream couch cushion with one cleaned square, visibly lighter."></picture><span class="marquee__tag glass">Halfway</span></li>
+            <li><picture><source type="image/webp" srcset="images/results/couch-blue-corner-lounge-shutters-before.webp"><img src="images/results/couch-blue-corner-lounge-shutters-before.jpg" width="972" height="696" loading="lazy" alt="Light blue corner lounge by plantation shutters, before cleaning."></picture><span class="marquee__tag glass">Before</span></li>
+            <li><picture><source type="image/webp" srcset="images/featured/couch-beige-suede-chaise-after.webp"><img src="images/featured/couch-beige-suede-chaise-after.jpg" width="960" height="1792" loading="lazy" alt="Beige suede chaise, evenly coloured after cleaning."></picture><span class="marquee__tag glass">After</span></li>
+            <li><picture><source type="image/webp" srcset="images/results/carpet-grey-wand-stripes-halfway.webp"><img src="images/results/carpet-grey-wand-stripes-halfway.jpg" width="972" height="696" loading="lazy" alt="Grey carpet with a clear line where cleaning stops."></picture><span class="marquee__tag glass">Halfway</span></li>
+            <li><picture><source type="image/webp" srcset="images/featured/couch-blue-corner-lounge-after.webp"><img src="images/featured/couch-blue-corner-lounge-after.jpg" width="972" height="696" loading="lazy" alt="Light blue corner lounge after cleaning, cushions up to dry."></picture><span class="marquee__tag glass">After</span></li>
+            <li><picture><source type="image/webp" srcset="images/featured/couch-beige-fabric-cushion-halfway.webp"><img src="images/featured/couch-beige-fabric-cushion-halfway.jpg" width="972" height="1624" loading="lazy" alt="Beige couch cushion mid-clean, upholstery tool in hand."></picture><span class="marquee__tag glass">Halfway</span></li>
+            <li><picture><source type="image/webp" srcset="images/featured/carpet-grey-wand-halfway.webp"><img src="images/featured/carpet-grey-wand-halfway.jpg" width="1200" height="1600" loading="lazy" alt="Grey carpet mid-clean, steel wand in the corner."></picture><span class="marquee__tag glass">Halfway</span></li>
+            <li><picture><source type="image/webp" srcset="images/results/couch-blue-sectional-after.webp"><img src="images/results/couch-blue-sectional-after.jpg" width="912" height="896" loading="lazy" alt="Blue fabric corner lounge after cleaning, an even deep blue."></picture><span class="marquee__tag glass">After</span></li>
+            <li><picture><source type="image/webp" srcset="images/featured/rugs-three-on-driveway.webp"><img src="images/featured/rugs-three-on-driveway.jpg" width="972" height="1624" loading="lazy" alt="Three patterned rugs laid out on a driveway."></picture><span class="marquee__tag glass">Rugs</span></li>
+            <li><picture><source type="image/webp" srcset="images/results/roof-tiles-pressure-halfway.webp"><img src="images/results/roof-tiles-pressure-halfway.jpg" width="972" height="976" loading="lazy" alt="Roof tiles halfway through pressure cleaning."></picture><span class="marquee__tag glass">Halfway</span></li>
+            <li><picture><source type="image/webp" srcset="images/featured/bedhead-white-tufted-bed-frame.webp"><img src="images/featured/bedhead-white-tufted-bed-frame.jpg" width="972" height="976" loading="lazy" alt="Light grey buttoned bedhead on a bed frame."></picture><span class="marquee__tag glass">Bedhead</span></li>
+            <li><picture><source type="image/webp" srcset="images/results/carpet-beige-wand-hose-halfway.webp"><img src="images/results/carpet-beige-wand-hose-halfway.jpg" width="972" height="1216" loading="lazy" alt="Beige carpet mid-clean with the wand and hose."></picture><span class="marquee__tag glass">Halfway</span></li>
+            <li><picture><source type="image/webp" srcset="images/featured/pressure-pavers-surface-cleaner-halfway.webp"><img src="images/featured/pressure-pavers-surface-cleaner-halfway.jpg" width="972" height="1216" loading="lazy" alt="Pavers half pressure cleaned with a surface cleaner."></picture><span class="marquee__tag glass">Halfway</span></li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section class="section on-black" aria-labelledby="bond-title">
-      <div class="wrap feature">
-        <div class="reveal"><div class="photo-frame photo-frame--tall"><picture class="photo photo--tall"><source type="image/webp" srcset="images/carpet-beige-living-room-wand-stripes-after.webp"><img src="images/carpet-beige-living-room-wand-stripes-after.jpg" width="486" height="608" alt="Empty beige living room carpet after steam cleaning, even wand stripes wall to wall" loading="lazy" decoding="async"></picture></div></div>
-        <div class="reveal">
-          <p class="kicker">Moving out?</p>
-          <h2 id="bond-title">Bond cleans from <span class="y">$249</span></h2>
-          <p class="lede">You have enough on with the move. We do the full clean, room by room, to the standard agents inspect for. Then you walk through it with us before we leave.</p>
-          <ol class="rooms">
-            <li>Kitchen and oven</li>
-            <li>Bathrooms</li>
-            <li>Bedrooms</li>
-            <li>Living areas</li>
-            <li>Floors</li>
-            <li>Windows and tracks</li>
-          </ol>
-          <div class="btn-row">
-            <a class="btn btn-yellow btn-lg" href="bond-cleaning.html">Book your bond clean</a>
-            <a class="btn btn-outline btn-lg" href="tel:+61405084108"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 0405 084 108</a>
-          </div>
-        </div>
+    <!-- Kinetic service rows: two lines of big words drift in opposite directions with scroll (static under reduced motion). -->
+    <section class="kin on-dark" aria-labelledby="kin-title">
+      <h2 id="kin-title" class="visually-hidden">What we clean</h2>
+      <ul class="visually-hidden"><li>Carpets</li><li>Couches</li><li>Rugs</li><li>Bond cleans</li><li>High pressure cleaning</li><li>Pest control</li></ul>
+      <div class="kin__rows" aria-hidden="true">
+        <div class="kin__row" data-kin="-1"><span class="kin__word">Carpets</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word kin__word--outline">Couches</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word">Rugs</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word kin__word--outline">Bond cleans</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word">High pressure</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word kin__word--outline">Pest control</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word">Carpets</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word kin__word--outline">Couches</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word">Rugs</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word kin__word--outline">Bond cleans</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word">High pressure</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""></div>
+        <div class="kin__row" data-kin="1"><span class="kin__word">Rugs</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word kin__word--outline">Bond cleans</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word">High pressure</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word kin__word--outline">Pest control</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word">Carpets</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word kin__word--outline">Couches</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word">Rugs</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word kin__word--outline">Bond cleans</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word">High pressure</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word kin__word--outline">Carpets</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""><span class="kin__word">Couches</span><img class="kin__mark" src="images/logo/sl-mark-96.png" width="56" height="56" alt=""></div>
       </div>
     </section>
 
+    <!-- 3. What we do: horizontal service cards for the services the client confirmed (Dec 2026), plus pest control (11 Dec). Mattresses and stain & odour stay on services.html. -->
+    <section class="section wwd" aria-labelledby="wwd-title">
+      <div class="wrap">
+        <div class="section__head" data-in>
+          <h2 id="wwd-title">Inside and out, done at your place.</h2>
+        </div>
+        <ul class="wwd__grid">
+          <li class="wwd__item" data-wwd>
+            <article class="wwd-card">
+              <div class="wwd-card__media">
+                <picture>
+                  <source type="image/webp" srcset="images/featured/carpet-beige-living-room-wand-stripes-after.webp">
+                  <img src="images/featured/carpet-beige-living-room-wand-stripes-after.jpg" width="972" height="1216" loading="lazy" alt="Beige living room carpet after steam cleaning, with straight wand stripes across the floor.">
+                </picture>
+                <span class="tag glass">After</span>
+              </div>
+              <div class="wwd-card__body">
+                <h3 class="wwd-card__title"><a class="wwd-card__link" href="services.html#carpet">Carpet cleaning</a></h3>
+                <p class="wwd-card__price">From $99</p>
+                <span class="wwd-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></span>
+              </div>
+            </article>
+          </li>
+          <li class="wwd__item" data-wwd>
+            <article class="wwd-card">
+              <div class="wwd-card__media">
+                <picture>
+                  <source type="image/webp" srcset="images/featured/couch-blue-corner-lounge-after.webp">
+                  <img src="images/featured/couch-blue-corner-lounge-after.jpg" width="972" height="696" loading="lazy" alt="Light blue fabric corner lounge after cleaning, seats evenly coloured.">
+                </picture>
+                <span class="tag glass">After</span>
+              </div>
+              <div class="wwd-card__body">
+                <h3 class="wwd-card__title"><a class="wwd-card__link" href="services.html#couches">Couch &amp; rug cleaning</a></h3>
+                <p class="wwd-card__price">From $40</p>
+                <span class="wwd-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></span>
+              </div>
+            </article>
+          </li>
+          <li class="wwd__item" data-wwd>
+            <article class="wwd-card">
+              <div class="wwd-card__media">
+                <!-- Real carpet job (no bond clean photo yet): the card is about adding carpets to a move-out clean. Swap for a bond clean photo when the client sends one. -->
+                <picture><source type="image/webp" srcset="images/results/carpet-grey-wand-stripes-halfway.webp"><img src="images/results/carpet-grey-wand-stripes-halfway.jpg" width="972" height="696" loading="lazy" alt="Grey carpet in an empty room, half steam cleaned, with the wand at the top."></picture>
+                <span class="tag glass">Carpets</span>
+              </div>
+              <div class="wwd-card__body">
+                <h3 class="wwd-card__title"><a class="wwd-card__link" href="services.html#bond">Bond cleaning</a></h3>
+                <p class="wwd-card__price">From $499</p>
+                <span class="wwd-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></span>
+              </div>
+            </article>
+          </li>
+          <li class="wwd__item" data-wwd>
+            <article class="wwd-card">
+              <div class="wwd-card__media">
+                <picture><source type="image/webp" srcset="images/featured/pressure-pavers-surface-cleaner-halfway.webp"><img src="images/featured/pressure-pavers-surface-cleaner-halfway.jpg" width="972" height="1216" loading="lazy" alt="Front path pavers half pressure cleaned: the cleaned pavers are light, the rest still dark, with the surface cleaner in front."></picture>
+                <span class="tag glass">Halfway</span>
+              </div>
+              <div class="wwd-card__body">
+                <h3 class="wwd-card__title"><a class="wwd-card__link" href="services.html#pressure">High pressure cleaning</a></h3>
+                <p class="wwd-card__price">From $150</p>
+                <span class="wwd-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></span>
+              </div>
+            </article>
+          </li>
+          <li class="wwd__item wwd__item--wide" data-wwd>
+            <!-- Pest control added at the client's request (11 Dec 2026). No job photos yet: these are free-licence photos of the pests (credited in the footer), not SL jobs. Swap for real job photos when the client sends some. -->
+            <article class="wwd-card wwd-card--pest">
+              <div class="wwd-card__media wwd-card__media--pests">
+                <ul class="pest-grid pest-grid--card" aria-hidden="true">
+                  <li class="pest-grid__item">
+                    <picture><source srcset="images/pests/ant.webp" type="image/webp"><img src="images/pests/ant.jpg" alt="" width="800" height="600" loading="lazy" decoding="async"></picture>
+                    <span class="pest-grid__label">Ants</span>
+                  </li>
+                  <li class="pest-grid__item">
+                    <picture><source srcset="images/pests/cockroach.webp" type="image/webp"><img src="images/pests/cockroach.jpg" alt="" width="800" height="600" loading="lazy" decoding="async"></picture>
+                    <span class="pest-grid__label">Cockroaches</span>
+                  </li>
+                  <li class="pest-grid__item">
+                    <picture><source srcset="images/pests/huntsman-spider.webp" type="image/webp"><img src="images/pests/huntsman-spider.jpg" alt="" width="800" height="600" loading="lazy" decoding="async"></picture>
+                    <span class="pest-grid__label">Spiders</span>
+                  </li>
+                  <li class="pest-grid__item">
+                    <picture><source srcset="images/pests/brown-rat.webp" type="image/webp"><img src="images/pests/brown-rat.jpg" alt="" width="800" height="600" loading="lazy" decoding="async"></picture>
+                    <span class="pest-grid__label">Rodents</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="wwd-card__body">
+                <h3 class="wwd-card__title"><a class="wwd-card__link" href="services.html#pest">Pest control</a></h3>
+                <p class="wwd-card__line">Ants, cockroaches, spiders and rodents.</p>
+                <p class="wwd-card__price">Call for a price</p>
+                <span class="wwd-card__go" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></span>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Results teaser (static pairs, the only slider is in the hero) -->
+    <section class="section section--mist" aria-labelledby="results-title">
+      <div class="wrap">
+        <div class="section__head" data-in>
+          <h2 id="results-title">The photos do the talking</h2>
+        </div>
+        <ul class="cards cards--3">
+          <li data-in>
+            <figure class="card">
+              <div class="card__media card__media--pair">
+                <div class="card__img">
+                  <span class="tag glass">Before</span>
+                  <picture>
+                    <source type="image/webp" srcset="images/featured/couch-beige-suede-chaise-before.webp">
+                    <img src="images/featured/couch-beige-suede-chaise-before.jpg" width="960" height="1792" loading="lazy"
+                         alt="Beige suede chaise lounge before cleaning, with pale blotchy marks all over the seat.">
+                  </picture>
+                </div>
+                <div class="card__img">
+                  <span class="tag glass">After</span>
+                  <picture>
+                    <source type="image/webp" srcset="images/featured/couch-beige-suede-chaise-after.webp">
+                    <img src="images/featured/couch-beige-suede-chaise-after.jpg" width="960" height="1792" loading="lazy"
+                         alt="The same beige suede chaise after cleaning, the seat an even colour with the marks gone.">
+                  </picture>
+                </div>
+              </div>
+              <figcaption class="card__caption"><strong>Beige suede chaise lounge</strong></figcaption>
+            </figure>
+          </li>
+          <li data-in>
+            <figure class="card">
+              <div class="card__media">
+                <div class="card__img">
+                  <span class="tag glass">Halfway</span>
+                  <picture>
+                    <source type="image/webp" srcset="images/featured/carpet-grey-wand-halfway.webp">
+                    <img src="images/featured/carpet-grey-wand-halfway.jpg" width="1200" height="1600" loading="lazy"
+                         alt="Grey carpet halfway through steam cleaning: the cleaned area is lighter, with wand stripes, next to the darker uncleaned carpet. The cleaning wand is in shot.">
+                  </picture>
+                </div>
+              </div>
+              <figcaption class="card__caption"><strong>Grey carpet, mid-clean</strong></figcaption>
+            </figure>
+          </li>
+          <li data-in>
+            <figure class="card">
+              <div class="card__media">
+                <div class="card__img">
+                  <span class="tag glass">Halfway</span>
+                  <picture>
+                    <source type="image/webp" srcset="images/featured/couch-beige-fabric-cushion-halfway.webp">
+                    <img src="images/featured/couch-beige-fabric-cushion-halfway.jpg" width="972" height="1624" loading="lazy"
+                         alt="Beige fabric couch cushion halfway through cleaning: a lighter cleaned strip along the front edge, marks still on the back half, upholstery tool in hand.">
+                  </picture>
+                </div>
+              </div>
+              <figcaption class="card__caption"><strong>Beige fabric couch, mid-clean</strong></figcaption>
+            </figure>
+          </li>
+        </ul>
+        <a class="btn btn--ghost more-link" href="results.html" data-in>See all results
+          <span class="btn__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 5. How it works (a real sequence, so numbered; the rail fills as you scroll) -->
     <section class="section" aria-labelledby="how-title">
-      <div class="wrap">
-        <h2 id="how-title">Booking takes <mark>one phone call</mark></h2>
-        <ol class="steps">
-          <li class="reveal">
-            <h3>Call or message us</h3>
-            <p>Ring 0405 084 108 or 0466 986 000, or message us on Facebook.</p>
-          </li>
-          <li class="reveal">
-            <h3>Get your price</h3>
-            <p>We confirm the price and pick a day and time that suits you.</p>
-          </li>
-          <li class="reveal">
-            <h3>We clean</h3>
-            <p>We come to you. Clear small items first and tell us about pets.</p>
-          </li>
-          <li class="reveal">
-            <h3>You check it</h3>
-            <p>Have a look before we leave. Missed a spot? Tell us while we are still there.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section section--grey" aria-labelledby="about-title">
-      <div class="wrap feature feature--flip">
-        <div class="reveal"><div class="photo-frame photo-frame--tall photo-frame--black"><picture class="photo photo--tall"><source type="image/webp" srcset="images/carpet-grey-wand-halfway.webp"><img src="images/carpet-grey-wand-halfway.jpg" width="900" height="1200" alt="Grey carpet mid-clean, lighter cleaned area with wand marks beside darker carpet still to do" loading="lazy" decoding="async"></picture></div></div>
-        <div class="reveal">
-          <p class="kicker">Who we are</p>
-          <h2 id="about-title">A local crew with <mark>straight prices</mark></h2>
-          <p>We are based at Logan Reserve and work across Brisbane, Logan and the Gold Coast. Carpets, couches and bond cleans are our main focus, plus pest control, tile and grout, pressure washing and commercial cleaning.</p>
-          <p>The aim on every job is simple: leave you with a clean and comfy space, at the price we told you on the phone.</p>
-          <ul class="dash-list">
-            <li>Prices are on the website, not hidden behind a form</li>
-            <li>A real person answers the phone</li>
-            <li>We come to your place, Monday to Saturday</li>
-          </ul>
+      <div class="wrap how">
+        <div class="how__intro" data-in>
+          <h2 id="how-title">One call and it's sorted.</h2>
+          <p>No forms and no waiting on an email. Call or text and we'll take it from there.</p>
+          <a class="btn btn--call" href="tel:+61405084108">Call <span class="phone">0405 084 108</span></a>
+        </div>
+        <div class="steps-wrap">
+          <span class="steps__rail" aria-hidden="true"></span>
+          <span class="steps__fill" aria-hidden="true"></span>
+          <ol class="steps">
+            <li data-in><h3>Call or text</h3><p>Call or text <a class="phone" href="tel:+61405084108">0405 084 108</a> and tell us what needs cleaning.</p></li>
+            <li data-in><h3>Get a quote</h3><p>We give you a quote and book a time.</p></li>
+            <li data-in><h3>We come to you</h3><p>We come to your place and clean it on the spot.</p></li>
+            <li data-in><h3>Check it</h3><p>You check it before we leave.</p></li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <section class="section section--yellow call-block" id="contact" aria-labelledby="call-title">
+    <!-- 6. What customers say -->
+    <!-- Real review excerpts from Google, checked 8 Dec 2026. Client to confirm they are happy for these to be shown. -->
+    <section class="section reviews on-dark" aria-labelledby="reviews-title">
       <div class="wrap">
-        <p class="kicker">Free quote over the phone</p>
-        <h2 id="call-title">Call us. We pick up.</h2>
-        <a class="big-number" href="tel:+61405084108">0405 084 108</a>
-        <p class="lede">Or try <a href="tel:+61466986000">0466 986 000</a>. Tell us what needs cleaning and roughly how big, and you get a price on the spot. Prefer to message? <a href="https://wa.me/61405084108" rel="noopener noreferrer">WhatsApp 0405 084 108</a>.</p>
-        <div class="call-grid">
-          <div>
-            <table class="hours">
-            <caption>Hours</caption>
-            <tbody>
-            <tr><th scope="row">Monday to Friday</th><td>8 am to 6 pm</td></tr>
-            <tr><th scope="row">Saturday</th><td>9 am to 3 pm</td></tr>
-            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
-            </tbody>
-          </table>
+        <div class="section__head" data-in>
+          <h2 id="reviews-title">In their words</h2>
+        </div>
+        <!-- Rating checked 8 Dec 2026. Update before launch. -->
+        <a class="g-badge" href="https://search.google.com/local/reviews?placeid=ChIJMUsGCsRBkWsRSV4vfIxOCLs" data-in>
+          <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>
+          <span class="g-badge__text"><span class="g-badge__score">4.9</span> <span class="g-badge__stars" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m12 2.6 2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" focusable="false"><path d="m12 2.6 2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" focusable="false"><path d="m12 2.6 2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" focusable="false"><path d="m12 2.6 2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" focusable="false"><path d="m12 2.6 2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8z"/></svg></span> <span class="g-badge__count">133 Google reviews</span></span>
+        </a>
+        <ul class="quotes">
+          <li data-in>
+            <figure class="quote quote--google">
+              <div class="quote__top"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span class="quote__src">Google review</span></div>
+              <blockquote><p>Very kind and fast worker, such a good price</p></blockquote>
+              <figcaption><a href="https://search.google.com/local/reviews?placeid=ChIJMUsGCsRBkWsRSV4vfIxOCLs">Posted on Google<span class="visually-hidden">: read it with all our reviews</span> <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></a></figcaption>
+            </figure>
+          </li>
+          <li data-in>
+            <figure class="quote quote--google">
+              <div class="quote__top"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span class="quote__src">Google review</span></div>
+              <blockquote><p>Very polite young man will be recommending his services to my friends and family</p></blockquote>
+              <figcaption><a href="https://search.google.com/local/reviews?placeid=ChIJMUsGCsRBkWsRSV4vfIxOCLs">Posted on Google<span class="visually-hidden">: read it with all our reviews</span> <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></a></figcaption>
+            </figure>
+          </li>
+          <li data-in>
+            <figure class="quote quote--google">
+              <div class="quote__top"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span class="quote__src">Google review</span></div>
+              <blockquote><p>Bed smells great also you can see the difference in one of the pics.</p></blockquote>
+              <figcaption><a href="https://search.google.com/local/reviews?placeid=ChIJMUsGCsRBkWsRSV4vfIxOCLs">Posted on Google<span class="visually-hidden">: read it with all our reviews</span> <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></a></figcaption>
+            </figure>
+          </li>
+        </ul>
+        <a class="btn btn--glass glass glass--dark more-link" href="https://search.google.com/local/reviews?placeid=ChIJMUsGCsRBkWsRSV4vfIxOCLs" data-in>Read all 133 reviews on Google
+          <span class="btn__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 7. Service area. Map added at the client's request (overrides the brief's "no map"). It shows the region only:
+         no street address and no customer locations. Add suburb names once the client confirms where he works. -->
+    <section class="section" id="area" aria-labelledby="area-title">
+      <div class="wrap area">
+        <div data-in>
+          <h2 id="area-title">We come to you</h2>
+        </div>
+        <div data-in>
+          <!-- Service area is the owner's own wording. A suburb list can be added once the client confirms it. -->
+          <p>Based in Logan Reserve. Servicing Logan, Brisbane and surrounding areas.</p>
+          <p>Not sure if you're in range? Call or text <a class="phone" href="tel:+61405084108">0405 084 108</a>.</p>
+        </div>
+      </div>
+      <figure class="wrap area-map" data-in>
+        <div class="area-map__frame">
+          <iframe src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!2m1!1sLogan+City+QLD!6i10"
+                  title="Google map of the service area: Logan, with Brisbane to the north"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+        <figcaption class="area-map__caption">
+          <span>Logan, Brisbane and surrounding areas</span>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Logan+City+QLD">Open in Google Maps</a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 8. Call block -->
+    <section class="call-block" aria-labelledby="call-title">
+      <div class="wrap" data-in>
+        <div class="call-panel on-dark">
+          <h2 id="call-title">Get a quote</h2>
+          <p>Tell us what needs cleaning and we'll give you a price.</p>
+          <a class="phone call-panel__number" href="tel:+61405084108">0405 084 108</a>
+          <p class="call-panel__alt">Or call <a class="phone" href="tel:+61466986000">0466 986 000</a></p>
+          <div class="call-panel__actions">
+            <a class="btn btn--call btn--magnetic" href="tel:+61405084108">Call</a>
+            <a class="btn btn--call" href="sms:+61405084108">Text</a>
+            <a class="btn btn--glass glass glass--dark" href="quote.html">Quote form</a>
+            <button class="btn btn--glass glass glass--dark copy-btn" type="button" data-copy="0405 084 108" hidden>
+              <span class="copy-btn__idle"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3h11v13h-2V5H8zM5 7h11v14H5zm2 2v10h7V9z"/></svg>Copy number</span>
+              <span class="copy-btn__done"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9.5 16.2-4-4L4 13.7l5.5 5.5L20 8.7l-1.5-1.5z"/></svg>Copied</span>
+            </button>
           </div>
-          <div>
-            <h3>Other ways to reach us</h3>
-            <ul class="social-list">
-              <li><a href="https://m.me/61553657351819" rel="noopener noreferrer"><span class="soc soc--ms"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M.001 11.639C.001 4.949 5.241 0 12.001 0S24 4.95 24 11.639c0 6.689-5.24 11.638-12 11.638-1.21 0-2.38-.16-3.47-.46a.96.96 0 0 0-.64.05l-2.39 1.05a.96.96 0 0 1-1.35-.85l-.07-2.14a.97.97 0 0 0-.32-.68A11.39 11.389 0 0 1 .002 11.64zm8.32-2.19l-3.52 5.6c-.35.53.32 1.139.82.75l3.79-2.87c.26-.2.6-.2.87 0l2.8 2.1c.84.63 2.04.4 2.6-.48l3.52-5.6c.35-.53-.32-1.13-.82-.75l-3.79 2.87c-.25.2-.6.2-.86 0l-2.8-2.1a1.8 1.8 0 0 0-2.61.48z"/></svg></span>Message us on Messenger</a></li>
-              <li><a href="https://wa.me/61405084108" rel="noopener noreferrer"><span class="soc soc--wa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span>WhatsApp 0405 084 108</a></li>
-              <li><a href="https://www.facebook.com/profile.php?id=61553657351819" rel="noopener noreferrer"><span class="soc soc--fb"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span>SL Cleaning Services on Facebook</a></li>
-              <li><a href="https://www.instagram.com/slcleanings/" rel="noopener noreferrer"><span class="soc soc--ig"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg></span>Instagram @slcleanings</a></li>
-              <li><a href="https://www.youtube.com/@slcleaningservice" rel="noopener noreferrer"><span class="soc soc--yt"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>YouTube @slcleaningservice</a></li>
-            </ul>
-            <p class="small"><a href="mailto:slcleaningserviceaud@gmail.com?subject=Quote%20request">slcleaningserviceaud@gmail.com</a></p>
-          </div>
-          <div>
-            <h3>Where we work</h3>
-            <p>Servicing Brisbane, Logan and the Gold Coast. Based at Logan Reserve.</p>
-          </div>
+          <span class="visually-hidden" aria-live="polite" data-copy-status></span>
         </div>
       </div>
     </section>
 
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer on-dark">
     <div class="wrap">
-      <div class="footer-grid">
+      <div class="site-footer__grid">
         <div>
-          <picture>
-            <source type="image/webp" srcset="images/logo-horizontal-640.webp">
-            <img class="footer-logo" src="images/logo-horizontal-640.png" width="640" height="185" alt="SL Cleaning Services" loading="lazy">
-          </picture>
-          <p>Carpet, upholstery, bond, pest, tile and pressure cleaning. We come to you.</p>
-          <ul class="socials" aria-label="Find us online">
-            <li><a class="soc soc--ms" href="https://m.me/61553657351819" rel="noopener noreferrer" aria-label="Message us on Messenger"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M.001 11.639C.001 4.949 5.241 0 12.001 0S24 4.95 24 11.639c0 6.689-5.24 11.638-12 11.638-1.21 0-2.38-.16-3.47-.46a.96.96 0 0 0-.64.05l-2.39 1.05a.96.96 0 0 1-1.35-.85l-.07-2.14a.97.97 0 0 0-.32-.68A11.39 11.389 0 0 1 .002 11.64zm8.32-2.19l-3.52 5.6c-.35.53.32 1.139.82.75l3.79-2.87c.26-.2.6-.2.87 0l2.8 2.1c.84.63 2.04.4 2.6-.48l3.52-5.6c.35-.53-.32-1.13-.82-.75l-3.79 2.87c-.25.2-.6.2-.86 0l-2.8-2.1a1.8 1.8 0 0 0-2.61.48z"/></svg></a></li>
-            <li><a class="soc soc--wa" href="https://wa.me/61405084108" rel="noopener noreferrer" aria-label="WhatsApp 0405 084 108"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a></li>
-            <li><a class="soc soc--fb" href="https://www.facebook.com/profile.php?id=61553657351819" rel="noopener noreferrer" aria-label="SL Cleaning Services on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></li>
-            <li><a class="soc soc--ig" href="https://www.instagram.com/slcleanings/" rel="noopener noreferrer" aria-label="Instagram @slcleanings"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg></a></li>
-            <li><a class="soc soc--yt" href="https://www.youtube.com/@slcleaningservice" rel="noopener noreferrer" aria-label="YouTube @slcleaningservice"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></li>
-          </ul>
+          <a class="footer-logo" href="index.html">
+            <picture><source type="image/webp" srcset="images/logo/sl-logo-horizontal-96.webp 1x, images/logo/sl-logo-horizontal-192.webp 2x"><img src="images/logo/sl-logo-horizontal-96.png" srcset="images/logo/sl-logo-horizontal-96.png 1x, images/logo/sl-logo-horizontal-192.png 2x" width="316" height="96" alt="SL Cleaning Services, home" loading="lazy"></picture>
+          </a>
+          <p>Mobile carpet, couch, rug, bond and high pressure cleaning, plus pest control, based in Logan Reserve.</p>
         </div>
         <div>
-          <h2>Pages</h2>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="services.html">Services and prices</a></li>
-            <li><a href="bond-cleaning.html">Bond cleaning</a></li>
-            <li><a href="services.html#pest">Pest control</a></li>
-            <li><a href="services.html#packages">Special packages</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
+          <a class="phone site-footer__phone" href="tel:+61405084108">0405 084 108</a>
+          <p><a href="sms:+61405084108">Send us a text</a></p>
+          <p class="site-footer__alt">Or call <a class="phone" href="tel:+61466986000">0466 986 000</a></p>
+          <p><a href="quote.html">Get a quote online</a></p>
+          <p class="site-footer__credit">Pest photos: ant by Richard Bartz (<a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>), cockroach by Alvesgaspar (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), spider and rat by Charles J. Sharp (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), all via <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, cropped.</p>
         </div>
-        <div>
-          <h2>Hours</h2>
-          <table class="hours">
-            <caption class="visually-hidden">Opening hours</caption>
-            <tbody>
-            <tr><th scope="row">Monday to Friday</th><td>8 am to 6 pm</td></tr>
-            <tr><th scope="row">Saturday</th><td>9 am to 3 pm</td></tr>
-            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div>
-          <h2>Contact</h2>
-          <ul>
-            <li><a href="tel:+61405084108">0405 084 108</a></li>
-            <li><a href="tel:+61466986000">0466 986 000</a></li>
-            <li><a href="mailto:slcleaningserviceaud@gmail.com?subject=Quote%20request">slcleaningserviceaud@gmail.com</a></li>
-            <li><a href="https://wa.me/61405084108" rel="noopener noreferrer">WhatsApp 0405 084 108</a></li>
-            <li><a href="https://m.me/61553657351819" rel="noopener noreferrer">Messenger</a></li>
-          </ul>
-          <p>Servicing Brisbane, Logan and the Gold Coast. Based at Logan Reserve.</p>
-        </div>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Our services</a></li>
+          <li><a href="results.html">Before &amp; after</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="areas.html">Service areas</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="quote.html">Get a quote</a></li>
+          <li><a href="https://search.google.com/local/reviews?placeid=ChIJMUsGCsRBkWsRSV4vfIxOCLs">Our Google reviews</a></li>
+          <li><a href="https://www.instagram.com/slcleanings/">Instagram</a></li>
+        </ul>
       </div>
-      <div class="footer-base">
-        <p>SL Cleaning Services. Logan Reserve, QLD.</p>
-      </div>
+      <p class="site-footer__legal">&copy; 2026 SL Cleaning Services <span aria-hidden="true">&middot;</span> <a href="privacy.html">Privacy policy</a></p>
     </div>
   </footer>
 
-  <aside class="fab" aria-label="Call or message us">
-    <a class="fab-btn fab-btn--call" href="tel:+61405084108" aria-label="Call 0405 084 108"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
-    <div class="fab-stack">
-      <a class="fab-btn fab-btn--wa" href="https://wa.me/61405084108" rel="noopener noreferrer" aria-label="WhatsApp us on 0405 084 108"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
-      <a class="fab-btn fab-btn--ms" href="https://m.me/61553657351819" rel="noopener noreferrer" aria-label="Message us on Facebook Messenger"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="ms-grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0099FF"/><stop offset=".6" stop-color="#A033FF"/><stop offset=".9" stop-color="#FF5280"/><stop offset="1" stop-color="#FF7061"/></linearGradient></defs><path fill="url(#ms-grad)" d="M.001 11.639C.001 4.949 5.241 0 12.001 0S24 4.95 24 11.639c0 6.689-5.24 11.638-12 11.638-1.21 0-2.38-.16-3.47-.46a.96.96 0 0 0-.64.05l-2.39 1.05a.96.96 0 0 1-1.35-.85l-.07-2.14a.97.97 0 0 0-.32-.68A11.39 11.389 0 0 1 .002 11.64zm8.32-2.19l-3.52 5.6c-.35.53.32 1.139.82.75l3.79-2.87c.26-.2.6-.2.87 0l2.8 2.1c.84.63 2.04.4 2.6-.48l3.52-5.6c.35-.53-.32-1.13-.82-.75l-3.79 2.87c-.25.2-.6.2-.86 0l-2.8-2.1a1.8 1.8 0 0 0-2.61.48z"/></svg></a>
-    </div>
+  <aside class="call-bar glass" aria-label="Call, text or get a quote">
+    <a class="btn btn--call" href="tel:+61405084108">Call</a>
+    <a class="btn btn--call" href="sms:+61405084108">Text</a>
+    <a class="btn btn--call" href="quote.html">Quote</a>
   </aside>
 </body>
 </html>

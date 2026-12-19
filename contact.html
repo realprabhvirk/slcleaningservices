@@ -1,207 +1,197 @@
 <!DOCTYPE html>
-<html lang="en-AU" class="no-js">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Contact SL Cleaning Services | Free Quotes in Brisbane, Logan and Gold Coast</title>
-  <meta name="description" content="Call SL Cleaning Services on 0405 084 108 or 0466 986 000 for a free quote on carpet, couch, bond, pest, tile and grout, pressure and commercial cleaning across Brisbane, Logan and the Gold Coast.">
-  <!-- Add <link rel="canonical" href="https://YOUR-DOMAIN/contact.html"> once the domain is confirmed. -->
-  <meta name="theme-color" content="#0B0B0B">
-  <link rel="icon" href="images/favicon.ico" sizes="32x32">
-  <link rel="icon" href="images/logo-square-192.png" type="image/png" sizes="192x192">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | SL Cleaning Services, Logan</title>
+  <meta name="description" content="Contact SL Cleaning Services: call or text 0405 084 108 for a carpet, couch, rug, bond, high pressure cleaning or pest control quote across Logan, Brisbane and surrounding areas.">
+  <meta name="theme-color" content="#121110">
+
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="images/favicon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
+  <!-- Social cards. Uses the live pages.dev address; change these URLs if the site moves to its own domain. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SL Cleaning Services">
-  <meta property="og:locale" content="en_AU">
-  <meta property="og:title" content="Contact SL Cleaning Services | Free Quotes in Brisbane, Logan and Gold Coast">
-  <meta property="og:description" content="Call SL Cleaning Services on 0405 084 108 or 0466 986 000 for a free quote on carpet, couch, bond, pest, tile and grout, pressure and commercial cleaning across Brisbane, Logan and the Gold Coast.">
-  <meta property="og:image" content="images/og-image.jpg">
+  <meta property="og:title" content="Contact SL Cleaning Services">
+  <meta property="og:description" content="Call or text 0405 084 108 for a quote. We come to you across Logan and Brisbane.">
+  <meta property="og:image" content="https://slcleaningservices.pages.dev/images/og-logo-v2.jpg">
+  <meta property="og:url" content="https://slcleaningservices.pages.dev/contact.html">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="SL Cleaning Services logo with prices: carpets from $88, couches and rugs from $55, bond cleans from $499.">
+  <meta property="og:image:alt" content="SL Cleaning Services logo">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Contact SL Cleaning Services | Free Quotes in Brisbane, Logan and Gold Coast">
-  <meta name="twitter:description" content="Call SL Cleaning Services on 0405 084 108 or 0466 986 000 for a free quote on carpet, couch, bond, pest, tile and grout, pressure and commercial cleaning across Brisbane, Logan and the Gold Coast.">
-  <meta name="twitter:image" content="images/og-image.jpg">
+  <meta name="twitter:title" content="Contact Us | SL Cleaning Services, Logan">
+  <meta name="twitter:description" content="Call or text 0405 084 108 for a quote. We come to you across Logan and Brisbane.">
+  <meta name="twitter:image" content="https://slcleaningservices.pages.dev/images/og-logo-v2.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
-  <script src="main.js" defer></script>
-</head><body>
+  <script src="main.js"></script>
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="index.html">
-        <picture>
-          <source type="image/webp" srcset="images/logo-horizontal-320.webp 1x, images/logo-horizontal-640.webp 2x">
-          <img class="logo" src="images/logo-horizontal-320.png" srcset="images/logo-horizontal-320.png 1x, images/logo-horizontal-640.png 2x" width="320" height="92" alt="SL Cleaning Services, home">
-        </picture>
+    <div class="nav-shell glass">
+      <!-- Client's horizontal logo (supplied as a screenshot 10 Dec 2026; upscaled with EDSR, white background removed, padded). -->
+      <a class="wordmark" href="index.html" aria-label="SL Cleaning Services, home">
+        <picture><source type="image/webp" srcset="images/logo/sl-logo-horizontal-96.webp 1x, images/logo/sl-logo-horizontal-192.webp 2x"><img class="wordmark__logo" src="images/logo/sl-logo-horizontal-96.png" srcset="images/logo/sl-logo-horizontal-96.png 1x, images/logo/sl-logo-horizontal-192.png 2x" width="316" height="96" alt=""></picture>
       </a>
-
-      <nav class="site-nav" id="site-nav" aria-label="Main">
-        <ul>
+      <!-- Menu items are the owner's list (12 Dec 2026). -->
+      <nav class="site-nav" aria-label="Main">
+        <span class="nav-pill" aria-hidden="true"></span>
+        <ul class="site-nav__list">
           <li><a href="index.html">Home</a></li>
-          <li class="has-sub">
-            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="nav-services">Services<svg class="chev" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            <ul class="sub" id="nav-services">
-            <li><a href="services.html#carpet-upholstery">Carpet &amp; upholstery<small>from $88</small></a></li>
-            <li><a href="bond-cleaning.html">Bond cleaning<small>from $249</small></a></li>
-            <li><a href="services.html#pest">Pest control &amp; flea<small>from $99</small></a></li>
-            <li><a href="services.html#tile-pressure">Tile, grout &amp; pressure<small>from $99</small></a></li>
-            <li><a href="services.html#commercial">Commercial &amp; builders<small>free quote</small></a></li>
-            <li><a href="services.html#packages">Special packages<small>from $149</small></a></li>
-              <li class="sub-all"><a href="services.html">All services and prices</a></li>
-            </ul>
-          </li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Our services</a></li>
+          <li><a href="results.html">Before &amp; after</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="areas.html">Service areas</a></li>
           <li><a href="contact.html" aria-current="page">Contact</a></li>
         </ul>
       </nav>
-
-      <a class="ig-link" href="https://www.instagram.com/slcleanings/" rel="noopener noreferrer" aria-label="SL Cleaning Services on Instagram">
-        <span class="ig-badge"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg></span><span class="ig-text">Instagram</span>
+      <a class="insta-btn" href="https://www.instagram.com/slcleanings/" target="_blank" rel="noopener" aria-label="SL Cleaning Services on Instagram (opens in a new tab)">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="insta-btn__dot" cx="17.4" cy="6.6" r="1.1"/></svg>
       </a>
-
-      <a class="btn btn-yellow header-call" href="tel:+61405084108" aria-label="Call SL Cleaning Services on 0405 084 108">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="call-long">0405 084 108</span><span class="call-short">Call</span>
-      </a>
-
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-        <span class="nav-toggle-bars"></span>
+      <a class="btn btn--call header-call" href="quote.html">Get a quote</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-sheet" aria-label="Open menu">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
+      <div class="menu-sheet glass" id="menu-sheet" hidden>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Our services</a></li>
+          <li><a href="results.html">Before &amp; after</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="areas.html">Service areas</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <div class="menu-sheet__actions">
+          <a class="btn btn--call menu-sheet__quote" href="quote.html">Get a quote</a>
+          <a class="btn btn--call" href="tel:+61405084108">Call</a>
+          <a class="btn btn--call" href="sms:+61405084108">Text</a>
+        </div>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <section class="page-head" aria-labelledby="page-title">
+
+    <section class="page-head on-dark" aria-labelledby="page-title">
       <div class="wrap">
-        <p class="kicker">Contact</p>
-        <h1 id="page-title">Call us. You get a price on the spot.</h1>
-        <p class="lede">Call, or message us on WhatsApp or Messenger. A real person answers and gives you a price before anything is booked.</p>
+        <h1 id="page-title" data-in="hero">Contact us</h1>
+        <p data-in="hero">Call or text for a quote. We come to you across Logan, Brisbane and surrounding areas.</p>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="ways-title">
-      <div class="wrap">
-        <h2 id="ways-title" class="visually-hidden">Ways to reach us</h2>
-        <div class="phones">
-          <a class="phone-tile" href="tel:+61405084108"><span>Call</span><strong>0405 084 108</strong></a>
-          <a class="phone-tile phone-tile--white" href="tel:+61466986000"><span>Or call</span><strong>0466 986 000</strong></a>
-          <a class="phone-tile phone-tile--wa" href="https://wa.me/61405084108" rel="noopener noreferrer"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>WhatsApp</span><strong>0405 084 108</strong></a>
-        </div>
-        <div class="split">
-          <div>
-            <h3>Email</h3>
-            <p><a href="mailto:slcleaningserviceaud@gmail.com?subject=Quote%20request">slcleaningserviceaud@gmail.com</a></p>
-            <h3>Message or follow us</h3>
-            <ul class="social-list">
-              <li><a href="https://m.me/61553657351819" rel="noopener noreferrer"><span class="soc soc--ms"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M.001 11.639C.001 4.949 5.241 0 12.001 0S24 4.95 24 11.639c0 6.689-5.24 11.638-12 11.638-1.21 0-2.38-.16-3.47-.46a.96.96 0 0 0-.64.05l-2.39 1.05a.96.96 0 0 1-1.35-.85l-.07-2.14a.97.97 0 0 0-.32-.68A11.39 11.389 0 0 1 .002 11.64zm8.32-2.19l-3.52 5.6c-.35.53.32 1.139.82.75l3.79-2.87c.26-.2.6-.2.87 0l2.8 2.1c.84.63 2.04.4 2.6-.48l3.52-5.6c.35-.53-.32-1.13-.82-.75l-3.79 2.87c-.25.2-.6.2-.86 0l-2.8-2.1a1.8 1.8 0 0 0-2.61.48z"/></svg></span>Message us on Messenger</a></li>
-              <li><a href="https://wa.me/61405084108" rel="noopener noreferrer"><span class="soc soc--wa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span>WhatsApp 0405 084 108</a></li>
-              <li><a href="https://www.facebook.com/profile.php?id=61553657351819" rel="noopener noreferrer"><span class="soc soc--fb"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span>SL Cleaning Services on Facebook</a></li>
-              <li><a href="https://www.instagram.com/slcleanings/" rel="noopener noreferrer"><span class="soc soc--ig"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg></span>Instagram @slcleanings</a></li>
-              <li><a href="https://www.youtube.com/@slcleaningservice" rel="noopener noreferrer"><span class="soc soc--yt"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>YouTube @slcleaningservice</a></li>
-            </ul>
-            <h3>Where we work</h3>
-            <p>Servicing Brisbane, Logan and the Gold Coast. Based at Logan Reserve.</p>
-            <p class="muted">We come to you. Not sure if we cover your suburb? Just call and ask.</p>
+    <section class="section" aria-label="Ways to contact us">
+      <div class="wrap contact">
+        <div class="call-panel on-dark" data-in>
+          <h2 id="call-title">Call or text</h2>
+          <p>The quickest way to a price. Tell us what needs cleaning.</p>
+          <a class="phone call-panel__number" href="tel:+61405084108">0405 084 108</a>
+          <p class="call-panel__alt">Or call <a class="phone" href="tel:+61466986000">0466 986 000</a></p>
+          <div class="call-panel__actions">
+            <a class="btn btn--call btn--magnetic" href="tel:+61405084108">Call</a>
+            <a class="btn btn--call" href="sms:+61405084108">Text</a>
+            <a class="btn btn--glass glass glass--dark" href="quote.html">Quote form</a>
+            <button class="btn btn--glass glass glass--dark copy-btn" type="button" data-copy="0405 084 108" hidden>
+              <span class="copy-btn__idle"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3h11v13h-2V5H8zM5 7h11v14H5zm2 2v10h7V9z"/></svg>Copy number</span>
+              <span class="copy-btn__done"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9.5 16.2-4-4L4 13.7l5.5 5.5L20 8.7l-1.5-1.5z"/></svg>Copied</span>
+            </button>
           </div>
-          <div class="box">
-            <table class="hours">
-            <caption>Hours</caption>
-            <tbody>
-            <tr><th scope="row">Monday to Friday</th><td>8 am to 6 pm</td></tr>
-            <tr><th scope="row">Saturday</th><td>9 am to 3 pm</td></tr>
-            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
-            </tbody>
-          </table>
-            <p class="muted">Calling after hours? Leave a message or send us a Facebook message and we will get back to you.</p>
-          </div>
+          <span class="visually-hidden" aria-live="polite" data-copy-status></span>
         </div>
-      </div>
-    </section>
 
-    <section class="section section--grey" aria-labelledby="tell-title">
-      <div class="wrap">
-        <h2 id="tell-title">What to tell us</h2>
-        <p class="lede">Have these ready and the call takes two minutes.</p>
-        <ul class="dash-list">
-          <li>Your suburb</li>
-          <li>What needs cleaning: carpet, couch, rug, outdoor area or a full bond clean</li>
-          <li>Rough size: number of rooms, seats, or bedrooms and bathrooms</li>
-          <li>Any pets, and any stains you are worried about</li>
-          <li>The date you need it done by</li>
+        <!-- Only confirmed details are listed. To add more, uncomment the matching item below and fill it in:
+             nothing goes live until the client confirms it (no guessed emails or social handles). -->
+        <ul class="contact-list">
+          <!-- Second number confirmed by the client by text, 11 Dec 2026. -->
+          <li class="contact-item glass" data-in>
+            <span class="contact-item__label">Second number</span>
+            <a class="contact-item__value phone" href="tel:+61466986000">0466 986 000</a>
+          </li>
+          <!-- Email as listed on the client's own Wix site (checked 12 Dec 2026). The quote form sends to it too. -->
+          <li class="contact-item glass" data-in>
+            <span class="contact-item__label">Email</span>
+            <a class="contact-item__value" href="mailto:slcleaningserviceaud@gmail.com">slcleaningserviceaud@gmail.com</a>
+          </li>
+          <li class="contact-item glass" data-in>
+            <span class="contact-item__label">Online</span>
+            <a class="contact-item__value" href="quote.html">Get a quote or book a clean <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></a>
+          </li>
+          <!-- FACEBOOK (needs the real page link)
+          <li class="contact-item glass" data-in>
+            <span class="contact-item__label">Facebook</span>
+            <a class="contact-item__value" href="https://www.facebook.com/PAGE">SL Cleaning Services</a>
+          </li> -->
+          <li class="contact-item glass" data-in>
+            <span class="contact-item__label">Instagram</span>
+            <a class="contact-item__value contact-item__value--insta" href="https://www.instagram.com/slcleanings/" target="_blank" rel="noopener"><span class="insta-btn insta-btn--sm" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="insta-btn__dot" cx="17.4" cy="6.6" r="1.1"/></svg></span>@slcleanings<span class="visually-hidden"> (opens in a new tab)</span> <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></a>
+          </li>
+          <!-- TIKTOK (handle starts "@slcleaningse..." on Google; needs the full handle)
+          <li class="contact-item glass" data-in>
+            <span class="contact-item__label">TikTok</span>
+            <a class="contact-item__value" href="https://www.tiktok.com/@HANDLE">@HANDLE</a>
+          </li> -->
+          <li class="contact-item glass" data-in>
+            <span class="contact-item__label">Service area</span>
+            <a class="contact-item__value" href="areas.html">Logan, Brisbane and surrounding areas <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></a>
+          </li>
+          <!-- Rating checked 8 Dec 2026. Update before launch. -->
+          <li class="contact-item glass" data-in>
+            <span class="contact-item__label">Google reviews</span>
+            <a class="contact-item__value" href="https://search.google.com/local/reviews?placeid=ChIJMUsGCsRBkWsRSV4vfIxOCLs">4.9 from 133 reviews <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.2 5.2 20 12l-6.8 6.8-1.4-1.4 4.4-4.4H4v-2h12.2l-4.4-4.4z"/></svg></a>
+          </li>
         </ul>
-        <div class="btn-row"><a class="btn btn-yellow btn-lg" href="tel:+61405084108"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 0405 084 108</a></div>
       </div>
     </section>
+
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer on-dark">
     <div class="wrap">
-      <div class="footer-grid">
+      <div class="site-footer__grid">
         <div>
-          <picture>
-            <source type="image/webp" srcset="images/logo-horizontal-640.webp">
-            <img class="footer-logo" src="images/logo-horizontal-640.png" width="640" height="185" alt="SL Cleaning Services" loading="lazy">
-          </picture>
-          <p>Carpet, upholstery, bond, pest, tile and pressure cleaning. We come to you.</p>
-          <ul class="socials" aria-label="Find us online">
-            <li><a class="soc soc--ms" href="https://m.me/61553657351819" rel="noopener noreferrer" aria-label="Message us on Messenger"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M.001 11.639C.001 4.949 5.241 0 12.001 0S24 4.95 24 11.639c0 6.689-5.24 11.638-12 11.638-1.21 0-2.38-.16-3.47-.46a.96.96 0 0 0-.64.05l-2.39 1.05a.96.96 0 0 1-1.35-.85l-.07-2.14a.97.97 0 0 0-.32-.68A11.39 11.389 0 0 1 .002 11.64zm8.32-2.19l-3.52 5.6c-.35.53.32 1.139.82.75l3.79-2.87c.26-.2.6-.2.87 0l2.8 2.1c.84.63 2.04.4 2.6-.48l3.52-5.6c.35-.53-.32-1.13-.82-.75l-3.79 2.87c-.25.2-.6.2-.86 0l-2.8-2.1a1.8 1.8 0 0 0-2.61.48z"/></svg></a></li>
-            <li><a class="soc soc--wa" href="https://wa.me/61405084108" rel="noopener noreferrer" aria-label="WhatsApp 0405 084 108"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a></li>
-            <li><a class="soc soc--fb" href="https://www.facebook.com/profile.php?id=61553657351819" rel="noopener noreferrer" aria-label="SL Cleaning Services on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></li>
-            <li><a class="soc soc--ig" href="https://www.instagram.com/slcleanings/" rel="noopener noreferrer" aria-label="Instagram @slcleanings"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg></a></li>
-            <li><a class="soc soc--yt" href="https://www.youtube.com/@slcleaningservice" rel="noopener noreferrer" aria-label="YouTube @slcleaningservice"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></li>
-          </ul>
+          <a class="footer-logo" href="index.html">
+            <picture><source type="image/webp" srcset="images/logo/sl-logo-horizontal-96.webp 1x, images/logo/sl-logo-horizontal-192.webp 2x"><img src="images/logo/sl-logo-horizontal-96.png" srcset="images/logo/sl-logo-horizontal-96.png 1x, images/logo/sl-logo-horizontal-192.png 2x" width="316" height="96" alt="SL Cleaning Services, home" loading="lazy"></picture>
+          </a>
+          <p>Mobile carpet, couch, rug, bond and high pressure cleaning, plus pest control, based in Logan Reserve.</p>
         </div>
         <div>
-          <h2>Pages</h2>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="services.html">Services and prices</a></li>
-            <li><a href="bond-cleaning.html">Bond cleaning</a></li>
-            <li><a href="services.html#pest">Pest control</a></li>
-            <li><a href="services.html#packages">Special packages</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
+          <a class="phone site-footer__phone" href="tel:+61405084108">0405 084 108</a>
+          <p><a href="sms:+61405084108">Send us a text</a></p>
+          <p class="site-footer__alt">Or call <a class="phone" href="tel:+61466986000">0466 986 000</a></p>
+          <p><a href="quote.html">Get a quote online</a></p>
         </div>
-        <div>
-          <h2>Hours</h2>
-          <table class="hours">
-            <caption class="visually-hidden">Opening hours</caption>
-            <tbody>
-            <tr><th scope="row">Monday to Friday</th><td>8 am to 6 pm</td></tr>
-            <tr><th scope="row">Saturday</th><td>9 am to 3 pm</td></tr>
-            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div>
-          <h2>Contact</h2>
-          <ul>
-            <li><a href="tel:+61405084108">0405 084 108</a></li>
-            <li><a href="tel:+61466986000">0466 986 000</a></li>
-            <li><a href="mailto:slcleaningserviceaud@gmail.com?subject=Quote%20request">slcleaningserviceaud@gmail.com</a></li>
-            <li><a href="https://wa.me/61405084108" rel="noopener noreferrer">WhatsApp 0405 084 108</a></li>
-            <li><a href="https://m.me/61553657351819" rel="noopener noreferrer">Messenger</a></li>
-          </ul>
-          <p>Servicing Brisbane, Logan and the Gold Coast. Based at Logan Reserve.</p>
-        </div>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Our services</a></li>
+          <li><a href="results.html">Before &amp; after</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="areas.html">Service areas</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="quote.html">Get a quote</a></li>
+          <li><a href="https://search.google.com/local/reviews?placeid=ChIJMUsGCsRBkWsRSV4vfIxOCLs">Our Google reviews</a></li>
+          <li><a href="https://www.instagram.com/slcleanings/">Instagram</a></li>
+        </ul>
       </div>
-      <div class="footer-base">
-        <p>SL Cleaning Services. Logan Reserve, QLD.</p>
-      </div>
+      <p class="site-footer__legal">&copy; 2026 SL Cleaning Services <span aria-hidden="true">&middot;</span> <a href="privacy.html">Privacy policy</a></p>
     </div>
   </footer>
 
-  <aside class="fab" aria-label="Call or message us">
-    <a class="fab-btn fab-btn--call" href="tel:+61405084108" aria-label="Call 0405 084 108"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
-    <div class="fab-stack">
-      <a class="fab-btn fab-btn--wa" href="https://wa.me/61405084108" rel="noopener noreferrer" aria-label="WhatsApp us on 0405 084 108"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
-      <a class="fab-btn fab-btn--ms" href="https://m.me/61553657351819" rel="noopener noreferrer" aria-label="Message us on Facebook Messenger"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="ms-grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0099FF"/><stop offset=".6" stop-color="#A033FF"/><stop offset=".9" stop-color="#FF5280"/><stop offset="1" stop-color="#FF7061"/></linearGradient></defs><path fill="url(#ms-grad)" d="M.001 11.639C.001 4.949 5.241 0 12.001 0S24 4.95 24 11.639c0 6.689-5.24 11.638-12 11.638-1.21 0-2.38-.16-3.47-.46a.96.96 0 0 0-.64.05l-2.39 1.05a.96.96 0 0 1-1.35-.85l-.07-2.14a.97.97 0 0 0-.32-.68A11.39 11.389 0 0 1 .002 11.64zm8.32-2.19l-3.52 5.6c-.35.53.32 1.139.82.75l3.79-2.87c.26-.2.6-.2.87 0l2.8 2.1c.84.63 2.04.4 2.6-.48l3.52-5.6c.35-.53-.32-1.13-.82-.75l-3.79 2.87c-.25.2-.6.2-.86 0l-2.8-2.1a1.8 1.8 0 0 0-2.61.48z"/></svg></a>
-    </div>
+  <aside class="call-bar glass" aria-label="Call, text or get a quote">
+    <a class="btn btn--call" href="tel:+61405084108">Call</a>
+    <a class="btn btn--call" href="sms:+61405084108">Text</a>
+    <a class="btn btn--call" href="quote.html">Quote</a>
   </aside>
 </body>
 </html>
