@@ -1,7 +1,6 @@
-// No contact form by design: contact is call/text only (client decision).
 // SL Cleaning Services: one site script. Motion uses GSAP, self-hosted in
 // /vendor (no CDN, no tracking). Everything works without JS or GSAP:
-// phone links are plain tel:/sms: links and all content is visible.
+// phone links are plain tel: links, WhatsApp links are plain wa.me links, and all content is visible.
 
 (function () {
   'use strict';
@@ -730,7 +729,7 @@
   /* ---------- Quote and booking form (quote.html) ----------
      Validates in the page, then posts to FormSubmit's AJAX endpoint, which emails the business.
      Without JS the form posts normally and FormSubmit redirects back with ?sent=1.
-     If sending fails, the visitor gets a ready-made text message instead, so nothing is lost. */
+     If sending fails, the visitor gets a ready-made WhatsApp message instead, so nothing is lost. */
   function initQuoteForm() {
     var form = $('#quote-form');
     if (!form) return;
@@ -787,7 +786,7 @@
     });
     form.addEventListener('change', function (e) { if (e.target.name === 'Services') validate(); });
 
-    function smsBody() {
+    function msgBody() {
       var d = new FormData(form);
       var lines = [d.get('Request') === 'Booking' ? 'Booking request' : 'Quote request'];
       lines.push('Services: ' + d.getAll('Services').join(', '));
@@ -820,8 +819,8 @@
           showStatus('ok', 'Thanks, your request has been sent. We\'ll call or text you back soon.');
         })
         .catch(function () {
-          var href = 'sms:+61405084108?&body=' + encodeURIComponent(smsBody());
-          showStatus('err', 'Sorry, that didn\'t send. <a href="' + href + '">Send it as a text instead</a> or call <a href="tel:+61405084108">0405 084 108</a>.');
+          var href = 'https://wa.me/61405084108?text=' + encodeURIComponent(msgBody());
+          showStatus('err', 'Sorry, that didn\'t send. <a href="' + href + '" target="_blank" rel="noopener">Send it on WhatsApp instead</a> or call <a href="tel:+61405084108">0405 084 108</a>.');
         })
         .then(function () { btn.disabled = false; label.textContent = 'Send request'; });
     });

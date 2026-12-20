@@ -1919,14 +1919,12 @@ body.is-locked { overflow: hidden; }
 .fab-btn svg { width: 30px; height: 30px; }
 .fab-btn:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 0 0 1px rgba(23, 21, 15, .06), 0 16px 34px -10px rgba(18, 17, 16, .5); }
 .fab-btn:active { transform: scale(.94); }
-.fab-btn--call { left: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); background: var(--hivis); }
+.fab-btn--call { left: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
 .fab-btn--call svg { width: 26px; height: 26px; fill: var(--ink); }
 .fab-stack { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 12px; pointer-events: none; }
 .fab-stack .fab-btn { position: relative; }
-.fab-btn--wa { background: #25D366; }
-.fab-btn--wa svg { fill: #fff; }
+.fab-btn--wa svg { width: 32px; height: 32px; fill: #25D366; }
 .fab-btn--ms svg { width: 30px; height: 30px; }
-.fab-stack { flex-direction: column-reverse; }
 @media (min-width: 768px) {
   .fab-btn--call { display: none; }
   .fab-stack { right: 24px; bottom: 24px; }
