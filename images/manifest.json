@@ -1,0 +1,384 @@
+{
+  "checked": "2026-12-10",
+  "rights_note": "All images are the business's own photos from its Google Business Profile. Owner must confirm each one before launch, and that none were uploaded by customers (brief 4.12, item 9).",
+  "images": [
+    {
+      "file": "images/featured/couch-blue-corner-lounge-stain-before.jpg",
+      "webp": "images/featured/couch-blue-corner-lounge-stain-before.webp",
+      "width": 972,
+      "height": 696,
+      "original_file": "images/source/uploads-2026-12-08/4.png",
+      "shows": "Close-up of a light blue fabric lounge's two seat cushions with a wide brown water mark on the left cushion.",
+      "type": "before",
+      "pair_id": "pair-01-blue-lounge",
+      "service": "couches",
+      "used_on": "Hero slider (before); results.html",
+      "notes": "Supplied as a 243px Google thumbnail. Enlarged to 972x696 with EDSR x4 super-resolution (a non-generative upscaling model, OpenCV dnn_superres) plus a light unsharp mask. Identical processing on the before and after images; the water mark and cleaned seats are unchanged. No generative AI, no retouching. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/featured/couch-blue-corner-lounge-seats-after.jpg",
+      "webp": "images/featured/couch-blue-corner-lounge-seats-after.webp",
+      "width": 972,
+      "height": 696,
+      "original_file": "images/source/uploads-2026-12-08/6.png",
+      "shows": "The same lounge's seat cushions after cleaning, no water mark; back cushions propped up to dry.",
+      "type": "after",
+      "pair_id": "pair-01-blue-lounge",
+      "service": "couches",
+      "used_on": "Hero slider (after); results.html",
+      "notes": "Supplied as a 243px Google thumbnail. Enlarged to 972x696 with EDSR x4 super-resolution (a non-generative upscaling model, OpenCV dnn_superres) plus a light unsharp mask. Identical processing on the before and after images; the water mark and cleaned seats are unchanged. No generative AI, no retouching. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/featured/couch-blue-corner-lounge-after.jpg",
+      "webp": "images/featured/couch-blue-corner-lounge-after.webp",
+      "width": 972,
+      "height": 696,
+      "original_file": "images/source/uploads-2026-12-08/6.png",
+      "shows": "Light blue fabric corner lounge after cleaning, back cushions stood up to dry, rug moved aside, light timber floor.",
+      "type": "after",
+      "pair_id": "pair-01-blue-lounge",
+      "service": "couches",
+      "used_on": "index.html tile; services.html #couches; results.html",
+      "notes": "Supplied as a 243px-wide Google thumbnail; enlarged 4x with EDSR super-resolution (OpenCV dnn_superres) plus a light unsharp mask; nothing added or removed. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/results/couch-blue-corner-lounge-shutters-before.jpg",
+      "webp": "images/results/couch-blue-corner-lounge-shutters-before.webp",
+      "width": 972,
+      "height": 696,
+      "original_file": "images/source/uploads-2026-12-08/10.png",
+      "shows": "Same light blue corner lounge before cleaning, wide shot beside white plantation shutters, water mark on the middle seat.",
+      "type": "before",
+      "pair_id": "pair-01-blue-lounge",
+      "service": "couches",
+      "used_on": "services.html #couches; results.html",
+      "notes": "Supplied as a 243px-wide Google thumbnail; enlarged 4x with EDSR super-resolution (OpenCV dnn_superres) plus a light unsharp mask; nothing added or removed. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/featured/couch-beige-suede-chaise-before.jpg",
+      "webp": "images/featured/couch-beige-suede-chaise-before.webp",
+      "width": 960,
+      "height": 1792,
+      "original_file": "images/source/uploads-2026-12-08/11.png",
+      "shows": "Beige suede chaise lounge before cleaning, pale blotchy marks across the seat.",
+      "type": "before",
+      "pair_id": "pair-02-beige-chaise",
+      "service": "couches",
+      "used_on": "index.html teaser; results.html",
+      "notes": "Supplied as a 243px-wide Google thumbnail; enlarged 4x with EDSR super-resolution (OpenCV dnn_superres) plus a light unsharp mask; nothing added or removed. Replace with the full-size original when available. Left half of the business's own before/after collage; their TikTok watermark (@slcleaningse...) cropped off. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged. Small crop (about 120px wide), so also resampled 2x with Lanczos and lightly sharpened so phones do not stretch it.",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/featured/couch-beige-suede-chaise-after.jpg",
+      "webp": "images/featured/couch-beige-suede-chaise-after.webp",
+      "width": 960,
+      "height": 1792,
+      "original_file": "images/source/uploads-2026-12-08/11.png",
+      "shows": "Beige suede chaise lounge after cleaning, seat evenly coloured.",
+      "type": "after",
+      "pair_id": "pair-02-beige-chaise",
+      "service": "couches",
+      "used_on": "index.html teaser; results.html",
+      "notes": "Supplied as a 243px-wide Google thumbnail; enlarged 4x with EDSR super-resolution (OpenCV dnn_superres) plus a light unsharp mask; nothing added or removed. Replace with the full-size original when available. Right half of the same collage. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged. Small crop (about 120px wide), so also resampled 2x with Lanczos and lightly sharpened so phones do not stretch it.",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/featured/couch-beige-fabric-cushion-halfway.jpg",
+      "webp": "images/featured/couch-beige-fabric-cushion-halfway.webp",
+      "width": 972,
+      "height": 1624,
+      "original_file": "images/source/uploads-2026-12-08/2.png",
+      "shows": "Beige fabric couch cushion mid-clean: clean strip along the front, marks behind; worker's hand and upholstery tool (no face).",
+      "type": "single (halfway)",
+      "pair_id": null,
+      "service": "couches",
+      "used_on": "index.html teaser; results.html",
+      "notes": "Supplied as a 243px-wide Google thumbnail; enlarged 4x with EDSR super-resolution (OpenCV dnn_superres) plus a light unsharp mask; nothing added or removed. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/results/couch-cream-fabric-cushion-halfway.jpg",
+      "webp": "images/results/couch-cream-fabric-cushion-halfway.webp",
+      "width": 972,
+      "height": 1624,
+      "original_file": "images/source/uploads-2026-12-08/8.jpg",
+      "shows": "Cream fabric couch cushion with one freshly cleaned, visibly lighter square; upholstery tool on the cushion.",
+      "type": "single (halfway)",
+      "pair_id": null,
+      "service": "couches",
+      "used_on": "results.html",
+      "notes": "Supplied as a 243px-wide Google thumbnail; enlarged 4x with EDSR super-resolution (OpenCV dnn_superres) plus a light unsharp mask; nothing added or removed. Replace with the full-size original when available. 9.jpg was an identical duplicate and was not used. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/featured/carpet-grey-wand-halfway.jpg",
+      "webp": "images/featured/carpet-grey-wand-halfway.webp",
+      "width": 900,
+      "height": 1200,
+      "original_file": "images/source/google-geougc-AA-BZggsbuH.jpg",
+      "shows": "Grey carpet mid-clean: lighter cleaned area with triangular wand marks beside darker uncleaned carpet; steel wand in shot.",
+      "type": "single (halfway)",
+      "pair_id": null,
+      "service": "carpet",
+      "used_on": "index.html teaser; services.html #carpet; results.html; og-image.jpg",
+      "notes": "Full-resolution original (3024x4032), resized to 1200px long edge. Re-exported 1200x1600 from the full-size original with light sharpening (10 Dec 2026).",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/results/carpet-grey-wand-stripes-halfway.jpg",
+      "webp": "images/results/carpet-grey-wand-stripes-halfway.webp",
+      "width": 972,
+      "height": 696,
+      "original_file": "images/source/uploads-2026-12-08/3.png",
+      "shows": "Grey carpet with a clear line between the freshly cleaned section and the darker section still to do; wand at the far wall.",
+      "type": "single (halfway)",
+      "pair_id": null,
+      "service": "carpet",
+      "used_on": "results.html",
+      "notes": "Supplied as a 243px-wide Google thumbnail; enlarged 4x with EDSR super-resolution (OpenCV dnn_superres) plus a light unsharp mask; nothing added or removed. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/featured/carpet-beige-living-room-wand-stripes-after.jpg",
+      "webp": "images/featured/carpet-beige-living-room-wand-stripes-after.webp",
+      "width": 972,
+      "height": 1216,
+      "original_file": "images/source/uploads-2026-12-08/1.png",
+      "shows": "Beige living room carpet after steam cleaning, straight even wand stripes wall to wall.",
+      "type": "after",
+      "pair_id": null,
+      "service": "carpet",
+      "used_on": "index.html tile; services.html #carpet; results.html",
+      "notes": "Supplied as a 243px-wide Google thumbnail; enlarged 4x with EDSR super-resolution (OpenCV dnn_superres) plus a light unsharp mask; nothing added or removed. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/og-image.jpg",
+      "webp": null,
+      "width": 1200,
+      "height": 630,
+      "original_file": "images/source/google-geougc-AA-BZggsbuH.jpg",
+      "shows": "1200x630 landscape crop of the grey carpet mid-clean photo, for social sharing cards.",
+      "type": "single (halfway)",
+      "pair_id": null,
+      "service": "carpet",
+      "used_on": "og:image / twitter:image on all pages",
+      "notes": "The brief asked for the hero 'after' image here, but that is only a thumbnail; this is the only full-resolution photo available.",
+      "source": "Google Business Profile — SL Cleaning Services"
+    },
+    {
+      "file": "images/featured/pressure-pavers-surface-cleaner-halfway.jpg",
+      "original_file": "images/source/uploads-2026-12-08/7.png",
+      "shows": "Front path pavers mid pressure clean with a surface cleaner; cleaned pavers light, the rest dark.",
+      "notes": "243px thumbnail enlarged 4x with EDSR plus a light unsharp mask. Used on the High pressure card (home) and section (services). Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "width": 972,
+      "height": 1216
+    },
+    {
+      "file": "images/results/carpet-beige-wand-hose-halfway.jpg",
+      "webp": "images/results/carpet-beige-wand-hose-halfway.webp",
+      "width": 972,
+      "height": 1216,
+      "original_file": "images/source/uploads-2026-12-10/34.png",
+      "shows": "Beige carpet partway through steam cleaning, wand and hose in shot.",
+      "type": "halfway",
+      "service": "carpet",
+      "used_on": "results.html; index.html strip",
+      "notes": "Supplied as a 243px Google thumbnail (uploaded by the user on 2026-12-10). Enlarged 4x with EDSR super-resolution (non-generative, OpenCV dnn_superres) plus a light unsharp mask. No generative AI, no retouching. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile / Instagram photo supplied by the user, 2026-12-10"
+    },
+    {
+      "file": "images/results/roof-tiles-pressure-halfway.jpg",
+      "webp": "images/results/roof-tiles-pressure-halfway.webp",
+      "width": 972,
+      "height": 976,
+      "original_file": "images/source/uploads-2026-12-10/35.png",
+      "shows": "Roof tiles partway through pressure cleaning, clean and dirty sections side by side.",
+      "type": "halfway",
+      "service": "pressure",
+      "used_on": "results.html; index.html strip",
+      "notes": "Supplied as a 243px Google thumbnail (uploaded by the user on 2026-12-10). Enlarged 4x with EDSR super-resolution (non-generative, OpenCV dnn_superres) plus a light unsharp mask. No generative AI, no retouching. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile / Instagram photo supplied by the user, 2026-12-10"
+    },
+    {
+      "file": "images/featured/bedhead-grey-tufted.jpg",
+      "webp": "images/featured/bedhead-grey-tufted.webp",
+      "width": 972,
+      "height": 696,
+      "original_file": "images/source/uploads-2026-12-10/36.png",
+      "shows": "Grey tufted upholstered bedhead after cleaning.",
+      "type": "after",
+      "service": "mattresses",
+      "used_on": "services.html; results.html; index.html strip",
+      "notes": "Supplied as a 243px Google thumbnail (uploaded by the user on 2026-12-10). Enlarged 4x with EDSR super-resolution (non-generative, OpenCV dnn_superres) plus a light unsharp mask. No generative AI, no retouching. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile / Instagram photo supplied by the user, 2026-12-10"
+    },
+    {
+      "file": "images/featured/bedhead-white-tufted-bed-frame.jpg",
+      "webp": "images/featured/bedhead-white-tufted-bed-frame.webp",
+      "width": 972,
+      "height": 976,
+      "original_file": "images/source/uploads-2026-12-10/37.png",
+      "shows": "White tufted upholstered bed frame and bedhead.",
+      "type": "after",
+      "service": "mattresses",
+      "used_on": "services.html; results.html",
+      "notes": "Supplied as a 243px Google thumbnail (uploaded by the user on 2026-12-10). Enlarged 4x with EDSR super-resolution (non-generative, OpenCV dnn_superres) plus a light unsharp mask. No generative AI, no retouching. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile / Instagram photo supplied by the user, 2026-12-10"
+    },
+    {
+      "file": "images/featured/rug-green-beige-patterned.jpg",
+      "webp": "images/featured/rug-green-beige-patterned.webp",
+      "width": 972,
+      "height": 1216,
+      "original_file": "images/source/uploads-2026-12-10/39.png",
+      "shows": "Green and beige patterned rug laid out after cleaning.",
+      "type": "after",
+      "service": "rugs",
+      "used_on": "services.html; results.html",
+      "notes": "Supplied as a 243px Google thumbnail (uploaded by the user on 2026-12-10). Enlarged 4x with EDSR super-resolution (non-generative, OpenCV dnn_superres) plus a light unsharp mask. No generative AI, no retouching. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile / Instagram photo supplied by the user, 2026-12-10"
+    },
+    {
+      "file": "images/featured/rugs-three-on-driveway.jpg",
+      "webp": "images/featured/rugs-three-on-driveway.webp",
+      "width": 972,
+      "height": 1624,
+      "original_file": "images/source/uploads-2026-12-10/40.png",
+      "shows": "Three rugs laid out on a driveway after cleaning.",
+      "type": "after",
+      "service": "rugs",
+      "used_on": "services.html; results.html; index.html strip",
+      "notes": "Supplied as a 243px Google thumbnail (uploaded by the user on 2026-12-10). Enlarged 4x with EDSR super-resolution (non-generative, OpenCV dnn_superres) plus a light unsharp mask. No generative AI, no retouching. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged.",
+      "source": "Google Business Profile / Instagram photo supplied by the user, 2026-12-10"
+    },
+    {
+      "file": "images/results/couch-blue-sectional-before.jpg",
+      "webp": "images/results/couch-blue-sectional-before.webp",
+      "width": 912,
+      "height": 896,
+      "original_file": "images/source/uploads-2026-12-10/38.png",
+      "shows": "Blue fabric sectional before cleaning. Cropped from the left panel of a before/after collage, avoiding the watermark (box 3,12,117,124).",
+      "type": "before",
+      "service": "couches",
+      "used_on": "results.html",
+      "notes": "Supplied as a 243px Google thumbnail (uploaded by the user on 2026-12-10). Enlarged 4x with EDSR super-resolution (non-generative, OpenCV dnn_superres) plus a light unsharp mask. No generative AI, no retouching. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged. Small crop (about 120px wide), so also resampled 2x with Lanczos and lightly sharpened so phones do not stretch it.",
+      "source": "Google Business Profile / Instagram photo supplied by the user, 2026-12-10"
+    },
+    {
+      "file": "images/results/couch-blue-sectional-after.jpg",
+      "webp": "images/results/couch-blue-sectional-after.webp",
+      "width": 912,
+      "height": 896,
+      "original_file": "images/source/uploads-2026-12-10/38.png",
+      "shows": "Same blue fabric sectional after cleaning. Cropped from the right panel of the collage (box 126,12,240,124).",
+      "type": "after",
+      "service": "couches",
+      "used_on": "results.html; index.html strip",
+      "notes": "Supplied as a 243px Google thumbnail (uploaded by the user on 2026-12-10). Enlarged 4x with EDSR super-resolution (non-generative, OpenCV dnn_superres) plus a light unsharp mask. No generative AI, no retouching. Replace with the full-size original when available. Re-processed 10 Dec 2026: EDSR x4 from the original thumbnail, then unsharp mask (radius 1.3, 45%); same settings on every before/after pair; colours and content unchanged. Small crop (about 120px wide), so also resampled 2x with Lanczos and lightly sharpened so phones do not stretch it.",
+      "source": "Google Business Profile / Instagram photo supplied by the user, 2026-12-10"
+    }
+  ],
+  "not_used": [
+    {
+      "original_file": "images/source/uploads-2026-12-08/5.png",
+      "shows": "Grey suede sectional, heavily marked, before cleaning.",
+      "reason": "Before only, no matching after yet. Usable if the after turns up."
+    },
+    {
+      "original_file": "images/source/uploads-2026-12-08/9.jpg",
+      "shows": "Cream couch cushion mid-clean.",
+      "reason": "Exact duplicate of 8.jpg."
+    },
+    {
+      "original_file": "images/source/google-grass-AABkmLeaZ2RH.jpg",
+      "shows": "Designed tile & grout promo flyer with blue house/spray-wand logo.",
+      "reason": "Not a result photo; advertises an excluded service and unconfirmed claims."
+    },
+    {
+      "original_file": "images/source/google-profile-avatar-ALV-UjUosbCe.jpg",
+      "shows": "Gold swallow 'SL' logo with phone +61 466 986 000.",
+      "reason": "Shows a different phone number from the listing. Logo use pending client confirmation."
+    }
+  ],
+  "media": [
+    {
+      "file": "media/hero-gold.webm",
+      "alt_formats": [
+        "media/hero-gold.mp4",
+        "media/hero-gold-poster.jpg"
+      ],
+      "shows": "Abstract flowing silk ribbon, recoloured gold on black to match the logo. Decorative hero background only, not a job photo.",
+      "source": "Free background video \"Blue Silk\" from motionsites.ai/backgrounds",
+      "notes": "From the Blue Silk loop: greyscale, inverted, curves to crush the background, tinted to logo gold (#E8B83C). 1280px, 10s loop, no audio. Plays only when motion is allowed."
+    },
+    {
+      "file": "pests/ant.jpg",
+      "alt_formats": [
+        "pests/ant.webp"
+      ],
+      "shows": "A red wood ant on a leaf. Illustrates the pest control service; not an SL job photo.",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Formica_rufa_sideview.jpg",
+      "author": "Richard Bartz",
+      "licence": "CC BY-SA 2.5",
+      "notes": "960px Commons thumbnail, cropped to 4:3, 800x600, light unsharp mask. Credited in the footer of index.html and services.html. Replace with real job photos when the client sends some."
+    },
+    {
+      "file": "pests/cockroach.jpg",
+      "alt_formats": [
+        "pests/cockroach.webp"
+      ],
+      "shows": "A cockroach on a white surface. Illustrates the pest control service; not an SL job photo.",
+      "source": "https://commons.wikimedia.org/wiki/File:Cockroach_July_2013-1.jpg",
+      "author": "Alvesgaspar",
+      "licence": "CC BY-SA 3.0",
+      "notes": "960px Commons thumbnail, cropped to 4:3, 800x600, light unsharp mask. Credited in the footer of index.html and services.html. Replace with real job photos when the client sends some."
+    },
+    {
+      "file": "pests/huntsman-spider.jpg",
+      "alt_formats": [
+        "pests/huntsman-spider.webp"
+      ],
+      "shows": "A huntsman spider on dry leaves. Illustrates the pest control service; not an SL job photo.",
+      "source": "https://commons.wikimedia.org/wiki/File:Huntsman_spider_(Sparassidae_sp.)_Ankasa.jpg",
+      "author": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "notes": "960px Commons thumbnail, cropped to 4:3, 800x600, light unsharp mask. Credited in the footer of index.html and services.html. Replace with real job photos when the client sends some."
+    },
+    {
+      "file": "pests/brown-rat.jpg",
+      "alt_formats": [
+        "pests/brown-rat.webp"
+      ],
+      "shows": "A brown rat at the edge of water. Illustrates the pest control service; not an SL job photo.",
+      "source": "https://commons.wikimedia.org/wiki/File:Brown_rat_(Rattus_norvegicus)_Drenthe_2.jpg",
+      "author": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "notes": "960px Commons thumbnail, cropped to 4:3, 800x600, light unsharp mask. Credited in the footer of index.html and services.html. Replace with real job photos when the client sends some."
+    }
+  ],
+  "logo": {
+    "source": "images/source/google-profile-avatar-ALV-UjUosbCe.jpg (client's Google Business profile picture, same logo the client sent as a screenshot)",
+    "files": {
+      "images/logo/sl-mark-*.png/webp": "Circular crop of the swallow + SL monogram; header and favicons.",
+      "images/logo/sl-logo-480.png/webp, sl-logo-full.png": "Full logo with white background removed; footer. The +61 466 986 000 line under the band was painted out so the site shows one number (0405 084 108). Restore from source if the client wants it."
+    },
+    "header": {
+      "source": "images/source/client-logo-horizontal-2026-12-10.png (screenshot supplied by the client, 798x356)",
+      "files": "images/logo/sl-logo-horizontal-96/192.png/webp and -full.png",
+      "processing": "EDSR x4 upscale, light unsharp mask, white background removed (edge flood fill), padded so it isn't cropped tight. Replace with the original logo file if the client has one."
+    },
+    "share_image": {
+      "file": "images/og-logo-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "made_from": "images/logo/sl-logo-horizontal-full.png",
+      "used_on": "og:image and twitter:image on all four pages (link previews in iMessage, WhatsApp, Facebook)",
+      "notes": "Client's horizontal logo (gold divider line removed at the client's request) centred on the site's cream background with a soft gold glow. Made 11 Dec 2026."
+    }
+  }
+}
