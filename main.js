@@ -754,6 +754,12 @@
     $$('input[name="Request"]', form).forEach(function (r) { r.addEventListener('change', syncType); });
     syncType();
 
+    // Links from the commercial page (quote.html?service=commercial) arrive with Commercial cleaning ticked.
+    if (/[?&]service=commercial(&|$)/.test(location.search)) {
+      var commercial = $('#svc-commercial', form);
+      if (commercial) commercial.checked = true;
+    }
+
     if (/[?&]sent=1/.test(location.search)) showStatus('ok', 'Thanks, your request has been sent. We\'ll call or text you back soon.');
 
     function showStatus(kind, html) {

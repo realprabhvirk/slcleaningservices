@@ -471,6 +471,8 @@ h2 .w__in { display: inline-block; }
 @media (max-width: 819.98px) { .header-call { display: none; } }
 @media (min-width: 1200px) {
   .site-nav a { padding: .5rem .75rem; font-size: .95rem; }
+  /* Room for the Commercial link: the desktop bar matches the 1200px content width. */
+  .nav-shell { width: min(100%, var(--wrap)); }
 }
 @media (max-width: 1199.98px) {
   .insta-btn { margin-left: auto; }
@@ -2076,6 +2078,9 @@ a.pest-tile__line { color: var(--white); text-decoration: underline; text-decora
 .pest-tile--ask .pest-ico, .pest-tile--ask .pest-tile__label { color: var(--sea-deep); }
 .pest-tile--ask a.pest-tile__line { color: var(--sea-deep); text-decoration-color: rgba(18, 17, 16, .4); }
 #prep .why { margin-top: 0; align-self: start; }
+#areas .why { margin-top: 0; }
+/* Commercial page: the photo takes the wider column. */
+@media (min-width: 940px) { .service--photo .service__grid { grid-template-columns: 1.4fr 1fr; gap: 2.5rem 4rem; } .service--photo.service--flip .service__grid { grid-template-columns: 1fr 1.4fr; } }
 @media (prefers-reduced-motion: reduce) { .pest-tile img { transition: none; } .pest-tile:hover img { transform: none; } }
 @media (min-width: 1200px) {
   .site-nav .has-drop > a { gap: .2rem; padding-right: .55rem; }
@@ -2085,6 +2090,6 @@ a.pest-tile__line { color: var(--white); text-decoration: underline; text-decora
 @media (min-width: 1200px) and (max-width: 1339.98px) {
   .site-nav a { padding-inline: .55rem; font-size: .9rem; }
 }
-@media (min-width: 1340px) { .site-nav a { padding-inline: .65rem; } }
+@media (min-width: 1340px) { .site-nav a { padding-inline: .55rem; } }
 .insta-btn { flex-shrink: 0; }
 @media (max-width: 479.98px) { .hero-alert__more { display: none; } }
