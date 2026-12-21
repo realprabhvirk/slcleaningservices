@@ -726,6 +726,20 @@
     });
   }
 
+  /* ---------- Floating buttons: hide over booking cards, forms, call panels and the footer ---------- */
+  function initFabHide() {
+    var fab = $('.fab');
+    if (!fab || !('IntersectionObserver' in window)) return;
+    var zones = $$('[data-fab-hide], .quote-form-wrap, .call-panel, .site-footer');
+    if (!zones.length) return;
+    var visible = new Set();
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) visible.add(en.target); else visible.delete(en.target); });
+      root.classList.toggle('fab-hidden', visible.size > 0);
+    }, { rootMargin: '0px 0px -8% 0px' });
+    zones.forEach(function (z) { io.observe(z); });
+  }
+
   /* ---------- Quote and booking form (quote.html) ----------
      Validates in the page, then posts to FormSubmit's AJAX endpoint, which emails the business.
      Without JS the form posts normally and FormSubmit redirects back with ?sent=1.
@@ -752,13 +766,34 @@
       if (date) date.required = b;
     }
     $$('input[name="Request"]', form).forEach(function (r) { r.addEventListener('change', syncType); });
-    syncType();
 
-    // Links from the commercial page (quote.html?service=commercial) arrive with Commercial cleaning ticked.
-    if (/[?&]service=commercial(&|$)/.test(location.search)) {
-      var commercial = $('#svc-commercial', form);
-      if (commercial) commercial.checked = true;
+    // Presets from links: quote.html?service=carpet,rug&type=booking ticks those services (#svc-carpet, #svc-rug)
+    // and chooses "Book a clean". Booking cards on this page do the same without reloading.
+    function preset(services, booking) {
+      (services || '').split(',').forEach(function (key) {
+        var box = /^[a-z-]+$/.test(key) && document.getElementById('svc-' + key);
+        if (box && box.name === 'Services') box.checked = true;
+      });
+      if (booking) { var b = $('#type-book', form); if (b) b.checked = true; }
+      syncType();
     }
+    var search = location.search;
+    try { search = decodeURIComponent(search); } catch (err) { /* keep it raw */ }
+    var params = /[?&]service=([a-z,-]+)/.exec(search);
+    preset(params ? params[1] : '', /[?&]type=booking(&|$)/.test(search));
+    $$('[data-book]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        preset(a.getAttribute('data-book'), true);
+        var title = document.getElementById('form-title');
+        if (title) {
+          title.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'start' });
+          if (!title.hasAttribute('tabindex')) title.setAttribute('tabindex', '-1');
+          title.focus({ preventScroll: true });
+        }
+        if (history.replaceState) history.replaceState(null, '', a.getAttribute('href'));
+      });
+    });
 
     if (/[?&]sent=1/.test(location.search)) showStatus('ok', 'Thanks, your request has been sent. We\'ll call or text you back soon.');
 
@@ -846,6 +881,7 @@
     initSmoothScroll();
     initCopy();
     initQuoteForm();
+    initFabHide();
     initMotion();
     initMagnetic();
     initTilt();

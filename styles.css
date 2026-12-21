@@ -1753,25 +1753,36 @@ body.is-locked { overflow: hidden; }
 /* Live booking (client's Wix Bookings calendars) */
 .service__actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 .book-btn svg { width: 18px; height: 18px; fill: currentColor; margin-left: .35rem; }
+/* Booking cards (quote.html): compact, one clear "Book online" action each. */
 .book-grid { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
-@media (min-width: 640px) { .book-grid { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1024px) { .book-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 640px) { .book-grid { grid-template-columns: 1fr 1fr; gap: 1rem; } }
+@media (min-width: 1100px) { .book-grid { grid-template-columns: repeat(4, 1fr); } }
 .book-card {
-  display: grid; gap: 1.5rem; align-content: space-between; height: 100%; min-height: 9rem;
-  padding: 1.4rem 1.5rem; border-radius: var(--r-lg);
+  position: relative; isolation: isolate; overflow: hidden;
+  display: flex; flex-direction: column; gap: .45rem;
+  padding: 1.1rem 1.15rem 1.15rem; border-radius: var(--r-lg);
   background: linear-gradient(160deg, var(--sea-deep), var(--sea-mid)); color: var(--white);
-  text-decoration: none; box-shadow: var(--shadow-soft);
+  box-shadow: inset 0 0 0 1px var(--line-dark), var(--shadow-soft);
   transition: transform .4s var(--ease-out), box-shadow .4s var(--ease-out);
 }
-.book-card__name { font-family: var(--font-display); font-size: clamp(1.3rem, 2vw, 1.6rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.1; }
-.book-card__go { display: inline-flex; align-items: center; gap: .4rem; color: var(--hivis); font-weight: 800; }
-.book-card__go svg { width: 20px; height: 20px; fill: currentColor; transition: transform .4s var(--ease-spring); }
-.book-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
-.book-card:hover .book-card__go svg { transform: translateX(4px); }
-.book-card:focus-visible { outline: 3px solid var(--sea); outline-offset: 4px; }
+.book-card::before { position: absolute; inset: 0; z-index: -1; background: var(--gold-glow); opacity: .7; pointer-events: none; content: ""; }
+.book-card__top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .1rem .75rem; }
+@media (min-width: 640px) { .book-card__top { flex-direction: column; align-items: flex-start; } }
+.book-card__name { margin: 0; color: var(--white); font-family: var(--font-display); font-size: clamp(1.15rem, 1.6vw, 1.3rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+.book-card__price { flex: none; margin: 0; color: var(--hivis); font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; white-space: nowrap; }
+.book-card__price small { color: var(--sea-light); font-family: var(--font-body); font-size: .75rem; font-weight: 600; }
+.book-card__price--ask { font-family: var(--font-body); font-size: .9rem; }
+.book-card__line { margin: 0 0 .5rem; color: var(--on-dark-soft); font-size: .95rem; line-height: 1.4; }
+.book-card__btn { align-self: flex-start; min-height: 44px; margin-top: auto; padding-inline: 1.1rem; font-size: .98rem; }
+.book-card__btn svg { width: 18px; height: 18px; transition: transform .35s var(--ease-spring); }
+@media (hover: hover) and (pointer: fine) {
+  .book-card:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 1px rgba(232, 184, 60, .35), var(--shadow-lift); }
+  .book-card:hover .book-card__btn svg { transform: translateX(3px); }
+}
 .book-now__other { margin-top: 1.5rem; color: var(--ink-soft); }
+#book-title, #form-title { scroll-margin-top: 110px; }
 .quote-form__title { margin: 0; font-size: clamp(1.6rem, 3vw, 2.2rem); }
-@media (prefers-reduced-motion: reduce) { .book-card, .book-card__go svg { transition: none; } .book-card:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .book-card, .book-card__btn svg { transition: none; } .book-card:hover { transform: none; } }
 
 /* Google-branded review cards: real review text, verbatim. No names or per-review stars (not verified). */
 .g-logo { flex: none; width: 26px; height: 26px; }
@@ -1931,7 +1942,18 @@ body.is-locked { overflow: hidden; }
   .fab-btn--call { display: none; }
   .fab-stack { right: 24px; bottom: 24px; }
 }
-@media (max-width: 767.98px) { :root { --bar-h: calc(86px + env(safe-area-inset-bottom, 0px)); } }
+@media (max-width: 767.98px) {
+  :root { --bar-h: calc(86px + env(safe-area-inset-bottom, 0px)); }
+  /* Phones: no call button floating over the page (Call is in every section and the menu);
+     WhatsApp and Messenger are smaller, stacked bottom-right, and step aside over cards, forms and the footer. */
+  .fab-btn--call { display: none; }
+  .fab-stack { right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); gap: 10px; }
+  .fab-btn { width: 48px; height: 48px; }
+  .fab-btn--wa svg { width: 26px; height: 26px; }
+  .fab-btn--ms svg { width: 24px; height: 24px; }
+  .fab-stack { transition: opacity .3s var(--ease-out), transform .3s var(--ease-out), visibility .3s; }
+  html.fab-hidden .fab-stack { opacity: 0; visibility: hidden; transform: translateY(12px); }
+}
 html.menu-open .fab { visibility: hidden; }
 @media (prefers-reduced-motion: reduce) { .fab-btn { transition: none; } .fab-btn:hover { transform: none; } }
 @media print { .fab { display: none; } }
