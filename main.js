@@ -475,7 +475,7 @@
       var timer;
       btn.hidden = false;
       function done(ok) {
-        if (status) status.textContent = ok ? 'Phone number copied' : 'Could not copy. The number is 0405 084 108.';
+        if (status) status.textContent = ok ? 'Phone number copied' : 'Could not copy. The number is 0466 986 000.';
         if (status) status.classList.toggle('is-shown', !ok);
         if (!ok) return;
         btn.classList.add('is-copied');
@@ -819,8 +819,8 @@
           showStatus('ok', 'Thanks, your request has been sent. We\'ll call or text you back soon.');
         })
         .catch(function () {
-          var href = 'https://wa.me/61405084108?text=' + encodeURIComponent(msgBody());
-          showStatus('err', 'Sorry, that didn\'t send. <a href="' + href + '" target="_blank" rel="noopener">Send it on WhatsApp instead</a> or call <a href="tel:+61405084108">0405 084 108</a>.');
+          var href = 'https://wa.me/61466986000?text=' + encodeURIComponent(msgBody());
+          showStatus('err', 'Sorry, that didn\'t send. <a href="' + href + '" target="_blank" rel="noopener">Send it on WhatsApp instead</a> or call <a href="tel:+61466986000">0466 986 000</a>.');
         })
         .then(function () { btn.disabled = false; label.textContent = 'Send request'; });
     });
