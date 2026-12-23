@@ -741,18 +741,31 @@
   }
 
   /* ---------- Quote and booking form (quote.html) ----------
-     Validates in the page, then posts to FormSubmit's AJAX endpoint, which emails the business.
+     Two ways to send the same details, both checked in the page first:
+     - WhatsApp (the main button, and what Enter does): opens a chat with the details written out;
+       the visitor presses send there. Nothing is sent until they do.
+     - Email: posts to FormSubmit's AJAX endpoint, which emails the business.
      Without JS the form posts normally and FormSubmit redirects back with ?sent=1.
      If sending fails, the visitor gets a ready-made WhatsApp message instead, so nothing is lost. */
   function initQuoteForm() {
     var form = $('#quote-form');
     if (!form) return;
     var status = $('.form-status', form);
-    var btn = $('button[type="submit"]', form);
+    var waBtn = $('[data-send="whatsapp"]', form);
+    var waHint = $('#wa-hint', form);
+    var btn = $('[data-send="email"]', form);
     var label = $('.btn__label', btn);
     var date = $('#date', form);
     var bookNote = $('[data-show-when="booking"]', form);
     var dateOpt = $('[data-opt-when="quote"]', form);
+
+    // WhatsApp needs JS to write the message, so its button only shows when JS runs.
+    waBtn.hidden = false;
+    waHint.hidden = false;
+    var idleLabel = 'Send by email instead';
+    label.textContent = idleLabel;
+    var byEmail = false;
+    btn.addEventListener('click', function () { byEmail = true; });
 
     // No past dates.
     var t = new Date();
@@ -827,25 +840,55 @@
     });
     form.addEventListener('change', function (e) { if (e.target.name === 'Services') validate(); });
 
+    // The WhatsApp message, one detail per line. *Stars* are WhatsApp's bold.
     function msgBody() {
       var d = new FormData(form);
-      var lines = [d.get('Request') === 'Booking' ? 'Booking request' : 'Quote request'];
-      lines.push('Services: ' + d.getAll('Services').join(', '));
-      ['Details', 'Suburb', 'Preferred date', 'Preferred time', 'Name'].forEach(function (k) {
-        var v = (d.get(k) || '').toString().trim();
-        if (v) lines.push(k + ': ' + v);
-      });
+      var booking = d.get('Request') === 'Booking';
+      var lines = [booking ? 'Hi SL Cleaning Services, I\'d like to book a clean.' : 'Hi SL Cleaning Services, I\'d like a quote.', ''];
+      function add(name, value) {
+        value = (value || '').toString().trim();
+        if (value) lines.push('*' + name + ':* ' + value);
+      }
+      add('Services', d.getAll('Services').join(', '));
+      add('Job details', d.get('Details'));
+      add('Suburb', d.get('Suburb'));
+      add('Preferred date', niceDate(d.get('Preferred date')));
+      add('Preferred time', d.get('Preferred time'));
+      add('Name', d.get('Name'));
+      add('Phone', d.get('Phone'));
+      add('Email', d.get('email'));
       return lines.join('\n');
+    }
+    // 2026-12-24 becomes Thu 24 Dec 2026.
+    function niceDate(iso) {
+      var p = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+      if (!p) return iso;
+      var day = new Date(+p[1], p[2] - 1, +p[3]);
+      return ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][day.getDay()] + ' ' + (+p[3]) + ' ' +
+        ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][p[2] - 1] + ' ' + p[1];
+    }
+    function waHref() { return 'https://wa.me/61466986000?text=' + encodeURIComponent(msgBody()); }
+
+    // The form keeps its answers, in case WhatsApp doesn't open or they come back to change something.
+    function sendWhatsApp() {
+      var href = waHref();
+      var win = window.open(href, '_blank');
+      showStatus('ok', 'Now press send in WhatsApp to finish. WhatsApp didn\'t open? <a href="' + href + '" target="_blank" rel="noopener">Open it again</a>.');
+      if (win) win.opener = null;
+      else location.href = href;
     }
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      var viaEmail = byEmail;
+      byEmail = false;
       var bad = validate();
       if (bad) {
         showStatus('err', 'Please check the highlighted fields.');
         bad.focus();
         return;
       }
+      if (!viaEmail) { sendWhatsApp(); return; }
       if ($('input[name="_honey"]', form).value) return;
       btn.disabled = true;
       label.textContent = 'Sending…';
@@ -860,10 +903,10 @@
           showStatus('ok', 'Thanks, your request has been sent. We\'ll call or text you back soon.');
         })
         .catch(function () {
-          var href = 'https://wa.me/61466986000?text=' + encodeURIComponent(msgBody());
+          var href = waHref();
           showStatus('err', 'Sorry, that didn\'t send. <a href="' + href + '" target="_blank" rel="noopener">Send it on WhatsApp instead</a> or call <a href="tel:+61466986000">0466 986 000</a>.');
         })
-        .then(function () { btn.disabled = false; label.textContent = 'Send request'; });
+        .then(function () { btn.disabled = false; label.textContent = idleLabel; });
     });
   }
 

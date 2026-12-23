@@ -1728,6 +1728,15 @@ body.is-locked { overflow: hidden; }
 .form-note { margin: 0; color: var(--ink-soft); font-size: .95rem; }
 .form-note a { color: var(--sea); }
 .form-actions .btn { min-height: 56px; padding-inline: 2rem; font-size: 1.1rem; }
+.form-actions { display: grid; gap: .75rem; }
+.form-actions .btn { width: 100%; }
+/* WhatsApp is the main way to send the form. Ink on WhatsApp green: white on it is too hard to read. */
+.form-actions .btn--send-wa { gap: .65rem; min-height: 68px; background: #25D366; color: var(--ink); font-size: 1.3rem; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 14px 30px -12px rgba(37, 211, 102, .75); }
+.form-actions .btn--send-wa:hover { background: #2FE072; }
+.btn--send-wa .wa-ico { width: 34px; height: 34px; margin-left: 0; background: transparent; }
+.btn--send-wa .wa-ico svg { width: 32px; height: 32px; fill: currentColor; }
+.form-actions__hint { margin: 0 0 .5rem; color: var(--ink-soft); font-size: .98rem; text-align: center; }
+.form-actions [hidden] { display: none; }
 .form-actions .btn[disabled] { opacity: .7; cursor: progress; }
 .form-status:empty { display: none; }
 .form-status { padding: 1rem 1.25rem; border-radius: 14px; background: var(--mist); font-weight: 600; }

@@ -116,7 +116,7 @@
     <section class="page-head on-dark" aria-labelledby="page-title">
       <div class="wrap">
         <h1 id="page-title" data-in="hero">Get a quote or book a clean</h1>
-        <p data-in="hero">Tell us what needs cleaning and when suits you. We'll call or text you back with a price and a time.</p>
+        <p data-in="hero">Fill in your details, tap the WhatsApp button and press send. We'll come back to you with a price and a time.</p>
       </div>
     </section>
 
@@ -125,7 +125,7 @@
       <div class="wrap">
         <div class="section__head" data-in>
           <h2 id="book-title">Book online</h2>
-          <p>Pick a service, choose a day and time that suits, and we'll confirm your booking by call or text.</p>
+          <p>Pick a service, choose a day and time that suits, then send it to us on WhatsApp. We'll confirm your booking there.</p>
         </div>
         <!-- Each card opens the form below with its service ticked and "Book a clean" chosen (main.js). Prices are the owner's "from" prices. -->
         <ul class="book-grid" data-in data-fab-hide>
@@ -199,9 +199,11 @@
     </section>
 
     <!-- Online quote and booking form (owner's request, 12 Dec 2026; replaces the brief's "no form").
+         Main button (23 Dec 2026): opens WhatsApp with the details written out; the visitor presses send there.
+         Second button: the same details by email. Without JS only the email button shows.
          Sent by email through FormSubmit (formsubmit.co, free, no account) to the business Gmail listed on the
          client's own Wix site. FormSubmit emails that address once to confirm it: nothing is delivered until the
-         client clicks that link. After confirming, FormSubmit gives a random alias: swap it in for the email in
+         client clicks that link. That only matters for the email button. After confirming, FormSubmit gives a random alias: swap it in for the email in
          data-endpoint and action below so the address is not in the page source.
          A booking here is a request: the client confirms the time by call or text. -->
     <section class="section section--mist" aria-labelledby="form-title">
@@ -286,10 +288,12 @@
             </div>
 
             <p class="form-note">We'll only use these details to reply to you about this request. See our <a href="privacy.html">privacy policy</a>.</p>
-            <p class="form-note form-note--book" data-show-when="booking" hidden>Booking requests are confirmed when we call or text you back. For carpet, couch and rug, bond or high pressure cleaning you can <a href="#book-title">pick a time online</a> instead.</p>
+            <p class="form-note form-note--book" data-show-when="booking" hidden>This is a booking request. Your day and time are set once we confirm them with you.</p>
 
             <div class="form-actions">
-              <button class="btn btn--call" type="submit"><span class="btn__label">Send request</span></button>
+              <button class="btn btn--send-wa" type="submit" data-send="whatsapp" aria-describedby="wa-hint" hidden><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span>Send on WhatsApp</button>
+              <p class="form-actions__hint" id="wa-hint" hidden>Opens WhatsApp with your details filled in. Just press send.</p>
+              <button class="btn btn--ghost" type="submit" data-send="email"><span class="btn__label">Send by email</span></button>
             </div>
             <div class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
           </form>
