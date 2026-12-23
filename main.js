@@ -781,7 +781,7 @@
     $$('input[name="Request"]', form).forEach(function (r) { r.addEventListener('change', syncType); });
 
     // Presets from links: quote.html?service=carpet,rug&type=booking ticks those services (#svc-carpet, #svc-rug)
-    // and chooses "Book a clean". Booking cards on this page do the same without reloading.
+    // and chooses "Book a clean".
     function preset(services, booking) {
       (services || '').split(',').forEach(function (key) {
         var box = /^[a-z-]+$/.test(key) && document.getElementById('svc-' + key);
@@ -794,18 +794,10 @@
     try { search = decodeURIComponent(search); } catch (err) { /* keep it raw */ }
     var params = /[?&]service=([a-z,-]+)/.exec(search);
     preset(params ? params[1] : '', /[?&]type=booking(&|$)/.test(search));
-    $$('[data-book]').forEach(function (a) {
-      a.addEventListener('click', function (e) {
-        e.preventDefault();
-        preset(a.getAttribute('data-book'), true);
-        var title = document.getElementById('form-title');
-        if (title) {
-          title.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'start' });
-          if (!title.hasAttribute('tabindex')) title.setAttribute('tabindex', '-1');
-          title.focus({ preventScroll: true });
-        }
-        if (history.replaceState) history.replaceState(null, '', a.getAttribute('href'));
-      });
+    // Every "Book online" link points at #book-title: choose "Book a clean" for them.
+    if (location.hash === '#book-title') preset('', true);
+    $$('a[href$="#book-title"]').forEach(function (a) {
+      a.addEventListener('click', function () { preset('', true); });
     });
 
     if (/[?&]sent=1/.test(location.search)) showStatus('ok', 'Thanks, your request has been sent. We\'ll call or text you back soon.');
