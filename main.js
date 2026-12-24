@@ -788,6 +788,8 @@
         if (box && box.name === 'Services') box.checked = true;
       });
       if (booking) { var b = $('#type-book', form); if (b) b.checked = true; }
+      var prop = $('#property', form);
+      if (prop && !prop.value && /(^|,)commercial(,|$)/.test(services || '')) prop.value = 'Commercial';
       syncType();
     }
     var search = location.search;
@@ -824,13 +826,35 @@
       check(name, 'name-error', !name.value.trim());
       check(phone, 'phone-error', phone.value.replace(/[^0-9]/g, '').length < 8);
       check(email, 'email-error', !!email.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim()));
+      var postcode = $('#postcode', form);
+      if (postcode) check(postcode, 'postcode-error', !!postcode.value.trim() && !/^\d{4}$/.test(postcode.value.trim()));
+      var consent = $('#consent', form);
+      if (consent) check(consent, 'consent-error', !consent.checked);
       return first;
     }
     // Once a field has been flagged, clear the flag as soon as it is fixed.
     form.addEventListener('input', function (e) {
       if (e.target.getAttribute('aria-invalid') === 'true' || e.target.name === 'Services') validate();
     });
-    form.addEventListener('change', function (e) { if (e.target.name === 'Services') validate(); });
+    form.addEventListener('change', function (e) {
+      if (e.target.name === 'Services' || e.target.getAttribute('aria-invalid') === 'true') validate();
+    });
+
+    // Request ID, e.g. SL-241226-7KQ3: made on the first send, kept for retries of the same request,
+    // and a new one once a request has gone through. It goes in the WhatsApp message and the email.
+    var requestId = '';
+    function getRequestId() {
+      if (requestId) return requestId;
+      var d = new Date(), abc = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789', tail = '';
+      var rnd = window.crypto && crypto.getRandomValues ? crypto.getRandomValues(new Uint32Array(4)) : [0, 0, 0, 0].map(function () { return Math.floor(Math.random() * 1e9); });
+      for (var i = 0; i < 4; i++) tail += abc[rnd[i] % abc.length];
+      requestId = 'SL-' + String(d.getFullYear()).slice(2) + ('0' + (d.getMonth() + 1)).slice(-2) + ('0' + d.getDate()).slice(-2) + '-' + tail;
+      return requestId;
+    }
+    // Both send buttons are locked while a request goes out, so it can't be sent twice.
+    function lockSend(on) {
+      [waBtn, btn].forEach(function (b) { if (b) { b.disabled = on; if (on) b.setAttribute('aria-disabled', 'true'); else b.removeAttribute('aria-disabled'); } });
+    }
 
     // The WhatsApp message, one detail per line. *Stars* are WhatsApp's bold.
     function msgBody() {
@@ -841,11 +865,14 @@
         value = (value || '').toString().trim();
         if (value) lines.push('*' + name + ':* ' + value);
       }
+      add('Request ID', getRequestId());
       add('Services', d.getAll('Services').join(', '));
+      add('Property type', d.get('Property type'));
+      add('Rooms', d.get('Rooms'));
       add('Job details', d.get('Details'));
-      add('Suburb', d.get('Suburb'));
+      add('Suburb', [d.get('Suburb'), d.get('Postcode')].filter(function (v) { return v && String(v).trim(); }).join(' '));
       add('Preferred date', niceDate(d.get('Preferred date')));
-      add('Preferred time', d.get('Preferred time'));
+      add('Preferred time', d.get('Preferred time') && d.get('Preferred time') !== 'Any time' ? d.get('Preferred time') + ' (to be confirmed)' : d.get('Preferred time'));
       add('Name', d.get('Name'));
       add('Phone', d.get('Phone'));
       add('Email', d.get('email'));
@@ -864,8 +891,10 @@
     // The form keeps its answers, in case WhatsApp doesn't open or they come back to change something.
     function sendWhatsApp() {
       var href = waHref();
+      lockSend(true);
+      setTimeout(function () { lockSend(false); }, 5000);
       var win = window.open(href, '_blank');
-      showStatus('ok', 'Now press send in WhatsApp to finish. WhatsApp didn\'t open? <a href="' + href + '" target="_blank" rel="noopener">Open it again</a>.');
+      showStatus('ok', 'Your request ID is <strong>' + getRequestId() + '</strong>. Now press send in WhatsApp to finish. WhatsApp didn\'t open? <a href="' + href + '" target="_blank" rel="noopener">Open it again</a>.');
       if (win) win.opener = null;
       else location.href = href;
     }
@@ -880,25 +909,34 @@
         bad.focus();
         return;
       }
+      if (waBtn && waBtn.disabled) return;
       if (!viaEmail) { sendWhatsApp(); return; }
       if ($('input[name="_honey"]', form).value) return;
-      btn.disabled = true;
+      var id = getRequestId();
+      lockSend(true);
       label.textContent = 'Sending…';
       var data = new FormData(form);
       data.set('Services', data.getAll('Services').join(', '));
+      data.set('Request ID', id);
+      data.set('_subject', 'New request ' + id + ' from the SL Cleaning website');
+      // FormSubmit's autoresponse goes to the address in the "email" field, if the customer gave one.
+      if ((data.get('email') || '').toString().trim()) {
+        data.set('_autoresponse', 'Thanks for contacting SL Cleaning Services. We have your request (ID ' + id + ') and will call or text you back soon to confirm a price and time. This is not a confirmed booking yet. Questions? Call or WhatsApp 0466 986 000.');
+      }
       fetch(form.getAttribute('data-endpoint'), { method: 'POST', body: data, headers: { Accept: 'application/json' } })
         .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (res) {
           if (!res.ok || String(res.j.success) !== 'true') throw new Error(res.j && res.j.message);
           form.reset();
           syncType();
-          showStatus('ok', 'Thanks, your request has been sent. We\'ll call or text you back soon.');
+          requestId = '';
+          showStatus('ok', 'Thanks, your request has been sent. Your request ID is <strong>' + id + '</strong>. We\'ll call or text you back soon.');
         })
         .catch(function () {
           var href = waHref();
-          showStatus('err', 'Sorry, that didn\'t send. <a href="' + href + '" target="_blank" rel="noopener">Send it on WhatsApp instead</a> or call <a href="tel:+61466986000">0466 986 000</a>.');
+          showStatus('err', 'Sorry, that didn\'t send. Try again, <a href="' + href + '" target="_blank" rel="noopener">send it on WhatsApp instead</a> or call <a href="tel:+61466986000">0466 986 000</a>. Your request ID is <strong>' + id + '</strong>.');
         })
-        .then(function () { btn.disabled = false; label.textContent = idleLabel; });
+        .then(function () { lockSend(false); label.textContent = idleLabel; });
     });
   }
 

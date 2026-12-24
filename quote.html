@@ -3,28 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Get a Quote or Book | SL Cleaning Services, Logan</title>
-  <meta name="description" content="Request a quote or book a clean online with SL Cleaning Services: carpet, couch, rug, mattress, bond, high pressure cleaning and pest control across Logan, Brisbane and the Gold Coast.">
+  <title>Get a Quote or Book | SL Cleaning Services, Logan, Brisbane, Ipswich &amp; Gold Coast</title>
+  <meta name="description" content="Request a quote or book a clean online with SL Cleaning Services: carpet, couch, rug, mattress, bond, high pressure cleaning and pest control across Logan, Brisbane (including the Northside), Ipswich and the Gold Coast.">
   <meta name="theme-color" content="#121110">
 
   <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="images/favicon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
-  <!-- Social cards. Uses the live pages.dev address; change these URLs if the site moves to its own domain. -->
+  <!-- Social cards. Uses the live domain, slcleaningservices.com.au. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SL Cleaning Services">
   <meta property="og:title" content="Get a quote | SL Cleaning Services">
-  <meta property="og:description" content="Request a quote or book a clean online. We come to you across Logan, Brisbane and the Gold Coast.">
-  <meta property="og:image" content="https://slcleaningservices-335.pages.dev/images/og-logo-v2.jpg">
-  <meta property="og:url" content="https://slcleaningservices-335.pages.dev/quote.html">
+  <meta property="og:description" content="Request a quote or book a clean online. We come to you across Logan, Brisbane (including the Northside), Ipswich and the Gold Coast.">
+  <meta property="og:image" content="https://slcleaningservices.com.au/images/og-logo-v2.jpg">
+  <meta property="og:url" content="https://slcleaningservices.com.au/quote.html">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="SL Cleaning Services logo">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Get a Quote or Book | SL Cleaning Services, Logan">
-  <meta name="twitter:description" content="Request a quote or book a clean online. We come to you across Logan, Brisbane and the Gold Coast.">
-  <meta name="twitter:image" content="https://slcleaningservices-335.pages.dev/images/og-logo-v2.jpg">
+  <meta name="twitter:title" content="Get a Quote or Book | SL Cleaning Services, Logan, Brisbane, Ipswich &amp; Gold Coast">
+  <meta name="twitter:description" content="Request a quote or book a clean online. We come to you across Logan, Brisbane (including the Northside), Ipswich and the Gold Coast.">
+  <meta name="twitter:image" content="https://slcleaningservices.com.au/images/og-logo-v2.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -136,7 +136,8 @@
                 data-endpoint="https://formsubmit.co/ajax/slcleaningserviceaud@gmail.com" novalidate>
             <input type="hidden" name="_subject" value="New request from the SL Cleaning website">
             <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_next" value="https://slcleaningservices-335.pages.dev/quote.html?sent=1">
+            <input type="hidden" name="_next" value="https://slcleaningservices.com.au/quote.html?sent=1">
+            <input type="hidden" name="Request ID" value="">
             <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
             <fieldset class="field field--choice">
@@ -156,24 +157,52 @@
               <label class="check" for="svc-mattress"><input type="checkbox" id="svc-mattress" name="Services" value="Mattress or bedhead cleaning"><span>Mattress or bedhead cleaning</span></label>
               <label class="check" for="svc-stain"><input type="checkbox" id="svc-stain" name="Services" value="Stain and odour treatment"><span>Stain and odour treatment</span></label>
               <label class="check" for="svc-bond"><input type="checkbox" id="svc-bond" name="Services" value="Bond cleaning"><span>Bond cleaning</span></label>
+              <label class="check" for="svc-tile"><input type="checkbox" id="svc-tile" name="Services" value="Tile and grout cleaning"><span>Tile &amp; grout cleaning</span></label>
               <label class="check" for="svc-pressure"><input type="checkbox" id="svc-pressure" name="Services" value="High pressure cleaning"><span>High pressure cleaning</span></label>
               <label class="check" for="svc-pest"><input type="checkbox" id="svc-pest" name="Services" value="Pest control"><span>Pest control</span></label>
               <label class="check" for="svc-commercial"><input type="checkbox" id="svc-commercial" name="Services" value="Commercial cleaning"><span>Commercial cleaning</span></label>
-              <label class="check" for="svc-other"><input type="checkbox" id="svc-other" name="Services" value="Something else"><span>Something else</span></label>
+              <label class="check" for="svc-other"><input type="checkbox" id="svc-other" name="Services" value="Other cleaning service"><span>Other cleaning service</span></label>
               </div>
               <p class="field__error" id="svc-error" hidden>Choose at least one service.</p>
             </fieldset>
 
             <div class="field">
-              <label for="details">Tell us about the job <span class="opt">(optional)</span></label>
-              <textarea id="details" name="Details" rows="4" placeholder="For example: 3 bedrooms of carpet and a 3-seater couch"></textarea>
+              <label for="details">Additional job details <span class="opt">(optional)</span></label>
+              <textarea id="details" name="Details" rows="4" aria-describedby="details-hint" placeholder="For example: 3 bedrooms of carpet and a 3-seater couch, a red wine stain, 2 dogs"></textarea>
+              <p class="field__hint" id="details-hint">Property size, stains or marks, pets, access or parking, and anything else we should know.</p>
             </div>
 
             <div class="field-row">
-              <div class="field field--full">
+              <div class="field">
                 <label for="suburb">Suburb</label>
                 <input type="text" id="suburb" name="Suburb" autocomplete="address-level2" required aria-describedby="suburb-error">
                 <p class="field__error" id="suburb-error" hidden>Enter your suburb.</p>
+              </div>
+              <div class="field">
+                <label for="postcode">Postcode <span class="opt">(optional)</span></label>
+                <input type="text" id="postcode" name="Postcode" autocomplete="postal-code" inputmode="numeric" maxlength="4" aria-describedby="postcode-error">
+                <p class="field__error" id="postcode-error" hidden>Postcodes are 4 numbers, like 4133.</p>
+              </div>
+              <div class="field">
+                <label for="property">Property type <span class="opt">(optional)</span></label>
+                <select id="property" name="Property type">
+                  <option value="">Choose one</option>
+                  <option value="House">House</option>
+                  <option value="Apartment">Apartment</option>
+                  <option value="Commercial">Commercial</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="rooms">Rooms <span class="opt">(optional)</span></label>
+                <select id="rooms" name="Rooms">
+                  <option value="">Not sure</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                  <option value="6 or more">6 or more</option>
+                </select>
               </div>
               <div class="field">
                 <label for="date">Preferred date <span class="opt" data-opt-when="quote">(optional)</span></label>
@@ -182,12 +211,16 @@
               </div>
               <div class="field">
                 <label for="time">Preferred time <span class="opt">(optional)</span></label>
-                <select id="time" name="Preferred time">
+                <select id="time" name="Preferred time" aria-describedby="time-hint">
                   <option value="Any time">Any time</option>
-                  <option value="Morning">Morning</option>
-                  <option value="Midday">Midday</option>
-                  <option value="Afternoon">Afternoon</option>
+                  <option value="7–9am">7–9am</option>
+                  <option value="9–11am">9–11am</option>
+                  <option value="11am–1pm">11am–1pm</option>
+                  <option value="1–3pm">1–3pm</option>
+                  <option value="3–5pm">3–5pm</option>
+                  <option value="5–7pm">5–7pm</option>
                 </select>
+                <p class="field__hint" id="time-hint">A preferred window. We confirm the time with you.</p>
               </div>
             </div>
 
@@ -209,7 +242,10 @@
               </div>
             </div>
 
-            <p class="form-note">We'll only use these details to reply to you about this request. See our <a href="privacy.html">privacy policy</a>.</p>
+            <div class="field">
+              <label class="check check--consent" for="consent"><input type="checkbox" id="consent" name="Privacy policy" value="Agreed" required aria-describedby="consent-error"><span><span class="check__text">I agree to the <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a>. My details are only used to reply to this request.</span></span></label>
+              <p class="field__error" id="consent-error" hidden>Tick the box to agree to the privacy policy before sending.</p>
+            </div>
             <p class="form-note form-note--book" data-show-when="booking" hidden>This is a booking request. Your day and time are set once we confirm them with you.</p>
 
             <div class="form-actions">
@@ -244,7 +280,7 @@
           <a class="footer-logo" href="index.html">
             <picture><source type="image/webp" srcset="images/logo/sl-logo-horizontal-96.webp 1x, images/logo/sl-logo-horizontal-192.webp 2x"><img src="images/logo/sl-logo-horizontal-96.png" srcset="images/logo/sl-logo-horizontal-96.png 1x, images/logo/sl-logo-horizontal-192.png 2x" width="316" height="96" alt="SL Cleaning Services, home" loading="lazy"></picture>
           </a>
-          <p>Mobile cleaning for homes and businesses: carpet, couch, rug, bond, commercial and high pressure cleaning, plus pest control, based in Logan Reserve.</p>
+          <p>Mobile cleaning for homes and businesses: carpet, couch, rug, bond, commercial and high pressure cleaning, plus pest control. Based in Logan Reserve, servicing Logan, Brisbane (including the Northside), Ipswich and the Gold Coast.</p>
           <ul class="socials" aria-label="Find us online">
             <li><a class="soc soc--ms" href="https://m.me/61553657351819" target="_blank" rel="noopener" aria-label="Message us on Facebook Messenger (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M.001 11.639C.001 4.949 5.241 0 12.001 0S24 4.95 24 11.639c0 6.689-5.24 11.638-12 11.638-1.21 0-2.38-.16-3.47-.46a.96.96 0 0 0-.64.05l-2.39 1.05a.96.96 0 0 1-1.35-.85l-.07-2.14a.97.97 0 0 0-.32-.68A11.39 11.389 0 0 1 .002 11.64zm8.32-2.19l-3.52 5.6c-.35.53.32 1.139.82.75l3.79-2.87c.26-.2.6-.2.87 0l2.8 2.1c.84.63 2.04.4 2.6-.48l3.52-5.6c.35-.53-.32-1.13-.82-.75l-3.79 2.87c-.25.2-.6.2-.86 0l-2.8-2.1a1.8 1.8 0 0 0-2.61.48z"/></svg></a></li>
             <li><a class="soc soc--wa" href="https://wa.me/61466986000" target="_blank" rel="noopener" aria-label="WhatsApp us on 0466 986 000 (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a></li>
@@ -269,13 +305,15 @@
           <li><a href="areas.html">Service areas</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="quote.html">Get a quote</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="terms.html">Terms &amp; conditions</a></li>
           <li><a href="https://search.google.com/local/reviews?placeid=ChIJMUsGCsRBkWsRSV4vfIxOCLs">Our Google reviews</a></li>
           <li><a href="https://www.instagram.com/slcleanings/">Instagram</a></li>
           <li><a href="https://www.facebook.com/profile.php?id=61553657351819">Facebook</a></li>
           <li><a href="https://www.youtube.com/@slcleaningservice">YouTube</a></li>
         </ul>
       </div>
-      <p class="site-footer__legal">&copy; 2026 SL Cleaning Services <span aria-hidden="true">&middot;</span> <a href="privacy.html">Privacy policy</a></p>
+      <p class="site-footer__legal">&copy; 2026 SL Cleaning Services <span aria-hidden="true">&middot;</span> ABN 23 643 600 711 <span aria-hidden="true">&middot;</span> <a href="privacy.html">Privacy policy</a> <span aria-hidden="true">&middot;</span> <a href="terms.html">Terms &amp; conditions</a></p>
     </div>
   </footer>
 
